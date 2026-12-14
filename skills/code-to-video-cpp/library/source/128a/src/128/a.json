@@ -1,0 +1,74 @@
+{
+  "style": "Two-tone graphic silhouettes",
+  "action": "A cyclist sprints across a diagonal finish, turns from black to white and raises a fist.",
+  "look": "Graphic design",
+  "subjects": [
+    "Sport",
+    "People",
+    "Transport"
+  ],
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Gesture",
+    "light": "Backlit",
+    "tags": [
+      "silhouette",
+      "black and white",
+      "high contrast",
+      "two tone",
+      "figure and ground",
+      "negative space",
+      "cycling",
+      "sports graphics",
+      "black on white",
+      "colour inversion",
+      "racing bicycle"
+    ],
+    "signature": "A single diagonal reverses the rider, the three rotating spokes and the road. Slim gaps keep the closest limbs legible where one solid crosses another.",
+    "form": "Build the whole subject in depth and articulate it against the real points of contact. Drive the wheels and crank together through the sprint and solve both knees to the moving pedals.",
+    "surface": "Use just two values per sample. Reveal a hairline of the background only at a depth jump where the near calf or lifting arm would merge with a more distant surface.",
+    "optics": "Track close to broadside. Sample the boundary in the plane of the track on every camera ray and reverse the two values across it before resolving the antialiasing.",
+    "timing": "Move the edge through the centre at frame 71. Release one hand after the wheels have crossed and open the framing for the raised fist.",
+    "frame": 72,
+    "check": "Check the hand crossing the helmet and the gaps between the spokes. If they disappear, separate the overlaps in depth or widen the openings before changing the palette.",
+    "bypass": "One fixed exposure with no figure-ground reversal",
+    "source": "main.cpp uses Cycle::bicycle, Racer::build and print to resolve the two exposures."
+  },
+  "adapt": {
+    "keep": "Keep the diagonal in the plane of the action and apply each value reversal to both the ground and the model.",
+    "change": "Replace Cycle and Racer with the new solids and assign the moving parts that need clearance to the foreground groups in Stage.",
+    "shared": "Stage in studio.hpp records the nearest surface and its group for every projected sample.",
+    "start": "main.cpp:115",
+    "main": "main.cpp:263"
+  },
+  "aliases": [
+    "binary black white",
+    "two-tone silhouette",
+    "sports ident",
+    "black and white minimalist animation",
+    "reversed silhouette",
+    "monochrome cycling"
+  ],
+  "simple": true,
+  "number": 509,
+  "id": "128a",
+  "title": "Two-tone graphic silhouettes",
+  "encodedTitle": "Two-tone graphic silhouettes · A cyclist sprints across a diagonal finish, turns from black to white and raises a fist.",
+  "crf": 15,
+  "poster": 72,
+  "entry": {
+    "keep": "Keep the diagonal in the plane of the action and apply each value reversal to both the ground and the model.",
+    "change": "Replace Cycle and Racer with the new solids and assign the moving parts that need clearance to the foreground groups in Stage.",
+    "shared": "Stage in studio.hpp records the nearest surface and its group for every projected sample.",
+    "start": "main.cpp:115",
+    "main": "main.cpp:263"
+  },
+  "collection": "Graphics",
+  "mechanism": "A single diagonal reverses the rider, the three rotating spokes and the road. Slim gaps keep the closest limbs legible where one solid crosses another.",
+  "risk": "Check the hand crossing the helmet and the gaps between the spokes. If they disappear, separate the overlaps in depth or widen the openings before changing the palette.",
+  "sha256": "bf43c52db10182343536a1179dae2a5f1ebe4b2a16bf30467d691fe222bb523a",
+  "sourceSha256": "07307cf53d34fc5dd5fa43b68a7d29dec34254b8131dbf563b83935e1a16832a"
+}

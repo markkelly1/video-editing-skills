@@ -1,0 +1,73 @@
+{
+  "style": "Chibi anime",
+  "action": "A tiny gardener heaves a daikon out of the earth, lands on her seat and holds up a smiling prize.",
+  "look": "Drawing & print",
+  "subjects": [
+    "People",
+    "Food & drink"
+  ],
+  "aliases": [
+    "Japanese chibi animation",
+    "super deformed",
+    "super-deformed anime",
+    "SD anime",
+    "kawaii",
+    "cute anime character"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Follow",
+    "movement": "Release",
+    "light": "Daylight",
+    "tags": [
+      "chibi",
+      "super deformed",
+      "anime",
+      "cel shading",
+      "daikon",
+      "gardener",
+      "kawaii",
+      "facial acting",
+      "oversized eyes",
+      "recoil",
+      "squash and stretch"
+    ],
+    "signature": "Put great weight in the head and almost none in the torso. Huge jewel eyes fold into a pair of brush curves on effort, impact and delight.",
+    "form": "Fit the jaw and sprouting hair around an oversized cranium. Sweep eyelids, irises and mouth over the moving cheek surface, then work a short pair of legs between planted boots and movable hips.",
+    "surface": "Use a narrow plum line, bands of colour on the locks and a field of fine radial strokes in each iris under two bright reflections.",
+    "optics": "Follow the brief flight with a slight lift and a wider field. Keep both boots visible and let the distant fence fall out of focus.",
+    "timing": "Give the first tug a false start. Break the root free on the second, let both feet clear the soil and stagger the return of the hips, head and smile.",
+    "frame": 137,
+    "check": "Compare the planted boots with the seated soles after release. A floating torso, rigid fringe or unchanging stare would spoil the sense of weight.",
+    "bypass": "An upright figure with static doll eyes",
+    "source": "main.cpp moveGardener, head, limbs, sprout and patch"
+  },
+  "adapt": {
+    "keep": "Keep the two-head scale, cheek-mounted eye surfaces, shut-eye curves and delayed head bounce.",
+    "change": "Place the new contact object first, then solve the grips and toe positions around its release point.",
+    "shared": "The garden, figure and loose soil share a depth buffer, a sun shadow map and a contour pass.",
+    "start": "main.cpp:57",
+    "main": "main.cpp:282"
+  },
+  "number": 592,
+  "id": "148d",
+  "title": "Chibi anime",
+  "encodedTitle": "Chibi anime · A tiny gardener heaves a daikon out of the earth, lands on her seat and holds up a smiling prize.",
+  "crf": 17,
+  "poster": 137,
+  "entry": {
+    "keep": "Keep the two-head scale, cheek-mounted eye surfaces, shut-eye curves and delayed head bounce.",
+    "change": "Place the new contact object first, then solve the grips and toe positions around its release point.",
+    "shared": "The garden, figure and loose soil share a depth buffer, a sun shadow map and a contour pass.",
+    "start": "main.cpp:57",
+    "main": "main.cpp:282"
+  },
+  "collection": "Graphics",
+  "mechanism": "Put great weight in the head and almost none in the torso. Huge jewel eyes fold into a pair of brush curves on effort, impact and delight.",
+  "risk": "Compare the planted boots with the seated soles after release. A floating torso, rigid fringe or unchanging stare would spoil the sense of weight.",
+  "sha256": "d7505cfd0b233fd6e15cb52ecd9e824f403d62a11117f74cf1df1516275ebbc0",
+  "sourceSha256": "69b4c4d5fdaf03e7c6040a66bac0b2d4f97d098b5d2377ea66408a245c62638e"
+}

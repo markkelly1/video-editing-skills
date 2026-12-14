@@ -1,0 +1,70 @@
+{
+  "style": "Scandinavian interior design",
+  "action": "A linen curtain billows beside a rocking chair. The wool fringe follows each swing as the chair settles.",
+  "look": "Naturalistic",
+  "subjects": [
+    "Architecture",
+    "Objects",
+    "Plants & insects"
+  ],
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Quiet",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Balance",
+    "light": "Daylight",
+    "tags": [
+      "Scandinavian interior",
+      "Nordic design",
+      "oak furniture",
+      "pale wood",
+      "natural light",
+      "rocking chair",
+      "linen",
+      "soft shadows",
+      "daylight interior"
+    ],
+    "signature": "A pale timber silhouette stands in a patch of window light. One dark woven accent connects the chair to the leaves across the room.",
+    "form": "Use slender tapered spindles, a steam-bent back rail and two circular runners. Leave enough bare floor to read the point of contact on each curve.",
+    "surface": "Run a fine grain along the wood, make the seat weave denser and give the throw a narrow pair of contrasting selvedges. Keep the painted wall low in contrast.",
+    "optics": "Track just above the arm of the chair. Combine broad window light and soft overhead occlusion, making the contact shadow tighter beside each runner.",
+    "timing": "Let a gust push the curtain away from the window. Roll the curved feet along the floor, delay the fringe slightly and reduce the rocking angle over two cycles.",
+    "frame": 52,
+    "check": "Follow the lower edge of each runner. The contact point should move along the boards without the foot slipping, hovering or passing through the floor.",
+    "bypass": "Furniture under uniform showroom light",
+    "source": "main.cpp uses Draft::chair to roll the runners, House::rocker to build the chair, House::blanket for the cloth and Day::expose for the window."
+  },
+  "adapt": {
+    "keep": "Keep the pale timber, open floor and one saturated textile or plant accent.",
+    "change": "Replace the chair with another light timber piece and move the window patch to catch its joints.",
+    "shared": "The joinery meshes in space.hpp use two light cameras through shadeDepth in light.hpp.",
+    "start": "main.cpp:51",
+    "main": "main.cpp:239"
+  },
+  "aliases": [
+    "Nordic interior",
+    "Scandinavian daylight",
+    "Scandi design",
+    "pale timber interior"
+  ],
+  "simple": true,
+  "number": 597,
+  "id": "150a",
+  "title": "Scandinavian interior design",
+  "encodedTitle": "Scandinavian interior design · A linen curtain billows beside a rocking chair. The wool fringe follows each swing as the chair settles.",
+  "crf": 15,
+  "poster": 52,
+  "entry": {
+    "keep": "Keep the pale timber, open floor and one saturated textile or plant accent.",
+    "change": "Replace the chair with another light timber piece and move the window patch to catch its joints.",
+    "shared": "The joinery meshes in space.hpp use two light cameras through shadeDepth in light.hpp.",
+    "start": "main.cpp:51",
+    "main": "main.cpp:239"
+  },
+  "collection": "Architecture",
+  "mechanism": "A pale timber silhouette stands in a patch of window light. One dark woven accent connects the chair to the leaves across the room.",
+  "risk": "Follow the lower edge of each runner. The contact point should move along the boards without the foot slipping, hovering or passing through the floor.",
+  "sha256": "1824d7db0c6feeead59a6fa368f5b5b7491dfec994fcb1f88bd095c4ed72b439",
+  "sourceSha256": "fdb3ded7aa1ca64cd1b9c4e99f127d8f9796ec629ff83e47059b44c0ded07bb4"
+}

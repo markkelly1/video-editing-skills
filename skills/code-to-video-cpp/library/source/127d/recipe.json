@@ -1,0 +1,71 @@
+{
+  "style": "Tone-on-tone studio colour",
+  "action": "A pink flamingo bows over its reflection, then lifts its bill as rings spread across the pink pool.",
+  "look": "Graphic design",
+  "subjects": [
+    "Birds",
+    "Water & sea life"
+  ],
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "tone on tone",
+      "single colour",
+      "pink studio",
+      "colour drenching",
+      "monochromatic",
+      "flamingo",
+      "lacquer sculpture",
+      "reflection",
+      "matching backdrop",
+      "pink water"
+    ],
+    "signature": "The bird, pool and backdrop share one pink scale. The sharp cast shadow crosses a curved rim while the softer reflection breaks into rings.",
+    "form": "Model a bird as a soft lacquer sculpture with a slender curved neck. Blend the tangent angle and length of each segment between two poses so the curve does not collapse as the head lowers.",
+    "surface": "Use one continuous colour ramp from deep berry to pale pink for every material. Set the darkest values aside for the eye, the end of the beak and the slim weight-bearing leg.",
+    "optics": "Project the geometry from the key to draw the shadow. Mirror the camera through the water and deflect that view with a travelling ripple, leaving the cast shadow in place.",
+    "timing": "Ease in as the bird stoops and let the first rings leave the bill around frame 57. Lift the head through a second wave and let the feathers settle in succession.",
+    "frame": 83,
+    "check": "Pause with the bill in the pool. It should meet its reflection exactly, and the wing should stay legible without needing a second hue.",
+    "bypass": "Independent colours for bird, water and set",
+    "source": "main.cpp uses Pose, Flamingo::model and Studio::colour with the shared rose ramp."
+  },
+  "adapt": {
+    "keep": "Keep the single value ramp, the cast shadow and the reflected pass separate, and reuse the same pose across both views.",
+    "change": "Replace the bird in Flamingo::model and attach the ripple origins to the new points of contact in print.",
+    "shared": "Stage in studio.hpp projects the same swept solids into the key, the reflected view and the main camera.",
+    "start": "main.cpp:48",
+    "main": "main.cpp:277"
+  },
+  "aliases": [
+    "one color still life",
+    "all pink set",
+    "tone on tone photography",
+    "colour drenched studio",
+    "monochrome product styling"
+  ],
+  "simple": true,
+  "number": 508,
+  "id": "127d",
+  "title": "Tone-on-tone studio colour",
+  "encodedTitle": "Tone-on-tone studio colour · A pink flamingo bows over its reflection, then lifts its bill as rings spread across the pink pool.",
+  "crf": 15,
+  "poster": 83,
+  "entry": {
+    "keep": "Keep the single value ramp, the cast shadow and the reflected pass separate, and reuse the same pose across both views.",
+    "change": "Replace the bird in Flamingo::model and attach the ripple origins to the new points of contact in print.",
+    "shared": "Stage in studio.hpp projects the same swept solids into the key, the reflected view and the main camera.",
+    "start": "main.cpp:48",
+    "main": "main.cpp:277"
+  },
+  "collection": "Cinematography",
+  "mechanism": "The bird, pool and backdrop share one pink scale. The sharp cast shadow crosses a curved rim while the softer reflection breaks into rings.",
+  "risk": "Pause with the bill in the pool. It should meet its reflection exactly, and the wing should stay legible without needing a second hue.",
+  "sha256": "f17a9383c06180001dab3574f660bed97947946c1af9fe0804e40a4cd62222d8",
+  "sourceSha256": "88c513c820ba9264ada3c09d4fb99c5f1246a2e5e4ea4b98165be29334fe9ddb"
+}

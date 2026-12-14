@@ -1,0 +1,73 @@
+{
+  "style": "Hidden-line wireframe",
+  "action": "A mint-green wireframe teapot tips an amber stream into a waiting cup, then settles as the last ripples flatten.",
+  "look": "Graphic design",
+  "subjects": [
+    "Objects",
+    "Food & drink"
+  ],
+  "simple": true,
+  "aliases": [
+    "wireframe 3D",
+    "hidden surface removal",
+    "hidden line rendering",
+    "vector display",
+    "polygon mesh",
+    "phosphor screen"
+  ],
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Flow",
+    "light": "Emissive",
+    "tags": [
+      "wireframe",
+      "hidden line",
+      "quad mesh",
+      "computer graphics",
+      "teapot",
+      "pour",
+      "tea",
+      "phosphor",
+      "vector display",
+      "occlusion",
+      "cup"
+    ],
+    "signature": "Luminous mint meridians describe solid volumes against a near-black field. A second mesh in amber runs out of the spout and rises inside the cup.",
+    "form": "Turn the bellies and rims from circular profiles. Sweep smaller sections along curved handle and spout paths, then place the same kind of grid on the falling liquid.",
+    "surface": "Measure screen distance to constant surface coordinates in each triangle and retain only the closest fragment. Thin the strokes where meridians converge and add a narrow halo after resolving depth.",
+    "optics": "Orbit slowly with a long lens. Lift the aim as the handle rises and look across the near lip so it hides the stream until the tea reaches the brim.",
+    "timing": "Lift before tipping, follow the path of each parcel after release and leave the tail falling as the pot rights itself. Let the tea settle during the descent.",
+    "frame": 89,
+    "check": "Inspect the handle against the belly and the stream behind the near wall. Rear grids must disappear cleanly and no diagonal should cut across a quad.",
+    "bypass": "Solid vessels with broad continuous shading",
+    "source": "main.cpp Film::tri, skin, sweep, teapot, vessel, pour and print"
+  },
+  "adapt": {
+    "keep": "Keep the depth-tested coordinate lines, careful spacing at grazing angles, restrained bloom and contrasting moving mesh.",
+    "change": "Replace teapot and vessel with new swept or revolved surfaces, then give the accent colour to one material moving between them.",
+    "shared": "All solids and the falling stream use the same surface sampler, analytic stroke widths and depth buffer.",
+    "start": "main.cpp:125",
+    "main": "main.cpp:259"
+  },
+  "number": 536,
+  "id": "134d",
+  "title": "Hidden-line wireframe",
+  "encodedTitle": "Hidden-line wireframe · A mint-green wireframe teapot tips an amber stream into a waiting cup, then settles as the last ripples flatten.",
+  "crf": 14,
+  "poster": 89,
+  "entry": {
+    "keep": "Keep the depth-tested coordinate lines, careful spacing at grazing angles, restrained bloom and contrasting moving mesh.",
+    "change": "Replace teapot and vessel with new swept or revolved surfaces, then give the accent colour to one material moving between them.",
+    "shared": "All solids and the falling stream use the same surface sampler, analytic stroke widths and depth buffer.",
+    "start": "main.cpp:125",
+    "main": "main.cpp:259"
+  },
+  "collection": "Graphics",
+  "mechanism": "Luminous mint meridians describe solid volumes against a near-black field. A second mesh in amber runs out of the spout and rises inside the cup.",
+  "risk": "Inspect the handle against the belly and the stream behind the near wall. Rear grids must disappear cleanly and no diagonal should cut across a quad.",
+  "sha256": "bbe51e0f725d212933d1c0c8b924dd6bc2b39aefaf260bba3bc99822b9dadc57",
+  "sourceSha256": "8f477b6dad34d6677609e4aa918f52d9b0356dc92bd642ed99ffd5f30fac1a4d"
+}

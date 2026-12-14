@@ -1,0 +1,70 @@
+{
+  "style": "Pushed black-and-white 35 mm",
+  "action": "A stick hits a wet snare. A crown of spray breaks into silver beads that hang in the stage light and fall back.",
+  "look": "Cinematic",
+  "subjects": [
+    "Performance",
+    "Objects"
+  ],
+  "aliases": [
+    "pushed film",
+    "grainy black and white",
+    "high speed monochrome",
+    "concert photography"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Handheld",
+    "movement": "Impact",
+    "light": "Chiaroscuro",
+    "tags": [
+      "35 mm",
+      "pushed film",
+      "black and white",
+      "grain",
+      "snare drum",
+      "concert",
+      "spray",
+      "slow motion",
+      "high contrast",
+      "stage lighting"
+    ],
+    "signature": "A hard lamp picks out a bead of water or a chrome edge against a deep, grainy black. The mid-tones climb steeply into those silver highlights.",
+    "form": "Stretch a deformable skin inside open metal hoops. Drive its depression, radiating wave, splash sheet and families of ballistic beads from one contact time.",
+    "surface": "Balance a matte membrane against narrow reflected strips on the hardware. Let the variance of the monochrome grain peak in middle densities and ease off in the brightest reflections.",
+    "optics": "Stay close to the plane of contact and drift sideways. Hold the tip in focus while the near rim and the small practical lamps behind it dissolve.",
+    "timing": "Give the stroke a short upward preparation, then compress the strike around 1.72 seconds. Catch the first rebound among the droplets and wait for the surface to quieten.",
+    "frame": 60,
+    "check": "Step through the strike. The bead must meet the dipping skin and its shadow at once, and individual droplets should remain distinguishable from fresh grain in the following frames.",
+    "bypass": "Clean low-contrast digital monochrome",
+    "source": "main.cpp snare, striker, spray and Stage::run with the Stage renderer in stage.hpp and focus gather in gate.hpp"
+  },
+  "adapt": {
+    "keep": "Keep one hard backlight, a short shadow toe and new clumps of density-dependent grain on each exposure.",
+    "change": "Replace snare, striker and spray with an action that briefly throws fine highlights into the unlit part of the frame.",
+    "shared": "Stage resolves shadows, reflected light, focus and the exposure clock for the drum, the stick and the airborne water.",
+    "start": "main.cpp:11",
+    "main": "stage.hpp:314"
+  },
+  "number": 571,
+  "id": "143c",
+  "title": "Pushed black-and-white 35 mm",
+  "encodedTitle": "Pushed black-and-white 35 mm · A stick hits a wet snare. A crown of spray breaks into silver beads that hang in the stage light and fall back.",
+  "crf": 16,
+  "poster": 60,
+  "entry": {
+    "keep": "Keep one hard backlight, a short shadow toe and new clumps of density-dependent grain on each exposure.",
+    "change": "Replace snare, striker and spray with an action that briefly throws fine highlights into the unlit part of the frame.",
+    "shared": "Stage resolves shadows, reflected light, focus and the exposure clock for the drum, the stick and the airborne water.",
+    "start": "main.cpp:11",
+    "main": "stage.hpp:314"
+  },
+  "collection": "Cinematography",
+  "mechanism": "A hard lamp picks out a bead of water or a chrome edge against a deep, grainy black. The mid-tones climb steeply into those silver highlights.",
+  "risk": "Step through the strike. The bead must meet the dipping skin and its shadow at once, and individual droplets should remain distinguishable from fresh grain in the following frames.",
+  "sha256": "3cb1a00b38a2bf45646b0002b9be51c005ea976b81d60a7802e8aa50f85dc3f3",
+  "sourceSha256": "70ca8f4973f0261b69a79da23e6bf1d273dc012c1791c2d3b68bc6930d7514c8"
+}

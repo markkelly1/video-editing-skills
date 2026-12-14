@@ -1,0 +1,4 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+clang++ -std=c++20 -O3 -ffast-math -DNDEBUG main.cpp -o render

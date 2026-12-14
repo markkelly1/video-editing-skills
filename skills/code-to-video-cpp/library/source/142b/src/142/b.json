@@ -1,0 +1,72 @@
+{
+  "style": "Low-pressure sodium night",
+  "action": "A cat watches passing headlights turn its amber perch into a scarlet postbox, then back again.",
+  "look": "Cinematic",
+  "subjects": [
+    "Animals",
+    "Architecture",
+    "Objects"
+  ],
+  "aliases": [
+    "sodium vapour",
+    "amber street lighting",
+    "wet street",
+    "selective colour",
+    "light sweep"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Quiet",
+    "scale": "Street",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Night",
+    "tags": [
+      "streetlamp",
+      "sodium light",
+      "headlights",
+      "metamerism",
+      "postbox",
+      "cat",
+      "brickwork",
+      "wet asphalt",
+      "night exterior",
+      "moving shadows"
+    ],
+    "signature": "A narrow amber spectrum collapses every surface to one hue. A passing beam brings the paint colours back one strip at a time.",
+    "form": "Keep the main subject clear of the background so its shadow can pass along the wall. Break the pavement plane at the kerb and give the darkest paint a few raised edges.",
+    "surface": "Assign the paint a response under sodium and a separate full colour reflectance. Roughen the reflected image on wet stone and keep a stronger glint in the eyes.",
+    "optics": "Render two light views, one under the fixed lamp and one moving near street level. Hold the exposure while the moving beam crosses the amber pool.",
+    "timing": "Turn the ears before the headlights arrive. Follow the sweep with the gaze, blink against the brightest patch and leave time for colour to drain out of the street.",
+    "frame": 55,
+    "check": "Look at the leading edge of the white beam on the postbox. Amber and red should coexist on the same cylinder while the kerb and wall cast independent shadows.",
+    "bypass": "Broad-spectrum streetlamp keeps the paint red",
+    "source": "main.cpp Sweep, shade and frame set the spectral response and moving light. night.hpp postbox and tabby.hpp Tabby::model stage the street."
+  },
+  "adapt": {
+    "keep": "Keep the two independent lighting passes and an object with a strong colour change under white light.",
+    "change": "Replace the postbox and perched cat with another pair of stationary and responsive subjects.",
+    "shared": "Project the same street into the lamp, headlight, camera and wet reflection views before compositing.",
+    "start": "main.cpp:3",
+    "main": "main.cpp:112"
+  },
+  "number": 566,
+  "id": "142b",
+  "title": "Low-pressure sodium night",
+  "encodedTitle": "Low-pressure sodium night · A cat watches passing headlights turn its amber perch into a scarlet postbox, then back again.",
+  "crf": 15,
+  "poster": 55,
+  "entry": {
+    "keep": "Keep the two independent lighting passes and an object with a strong colour change under white light.",
+    "change": "Replace the postbox and perched cat with another pair of stationary and responsive subjects.",
+    "shared": "Project the same street into the lamp, headlight, camera and wet reflection views before compositing.",
+    "start": "main.cpp:3",
+    "main": "main.cpp:112"
+  },
+  "collection": "Cinematography",
+  "mechanism": "A narrow amber spectrum collapses every surface to one hue. A passing beam brings the paint colours back one strip at a time.",
+  "risk": "Look at the leading edge of the white beam on the postbox. Amber and red should coexist on the same cylinder while the kerb and wall cast independent shadows.",
+  "sha256": "c7d4d8f21a54ebbfe979afc6fb536b539ff62a453c1852c0a0a50397a04bcb21",
+  "sourceSha256": "c46049f40f10e926afc7792611e0a607cb397f31b8c7be10477a0ce94668d36b"
+}

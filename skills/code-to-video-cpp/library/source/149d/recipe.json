@@ -1,0 +1,69 @@
+{
+  "style": "Japanese minimalism",
+  "action": "Two shoji screens slide apart to frame a maple. A red leaf settles on the tatami beside the tea bowl.",
+  "look": "Cinematic",
+  "subjects": [
+    "Architecture",
+    "Plants & insects",
+    "Objects"
+  ],
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Quiet",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Transmitted",
+    "tags": [
+      "Japanese interior",
+      "shoji",
+      "tatami",
+      "tea room",
+      "borrowed scenery",
+      "Japanese maple",
+      "translucent paper",
+      "autumn"
+    ],
+    "signature": "A dark timber grid divides the pale light. As the centre opens, the garden becomes the largest composition in the room.",
+    "form": "Build the screens on separate tracks above the sill. Keep the eye near seated height, the furniture below the garden and the branch clear of both posts.",
+    "surface": "Alternate thin cedar bars with fibrous translucent paper. Reserve the strongest colour for the leaves and keep the mat weave quieter than its woven borders.",
+    "optics": "Filter the leaf silhouettes through the closed panels. Project the changing width of the opening across the floor and let the air soften each successive hillside.",
+    "timing": "Ease both screens into their pockets. Release one leaf while the opening is still widening and let it turn twice on the way down.",
+    "frame": 92,
+    "check": "Watch the opening and the bright patch on the floor together. Changing the gap should move the edges of the light along the mat.",
+    "bypass": "An evenly lit room with an unframed garden",
+    "source": "main.cpp uses TeaRoom::screen and TeaRoom::garden for the two depths, Season for the travel and Wash::develop for the paper shadows."
+  },
+  "adapt": {
+    "keep": "Keep the low viewpoint, dark structural frame and one area of much stronger colour beyond the screens.",
+    "change": "Change the garden, season and foreground vessel while preserving the empty span of floor.",
+    "shared": "Mesh in space.hpp and Stage in studio.hpp keep the screens and garden in one camera while a separate garden pass supplies the paper shadows.",
+    "start": "main.cpp:18",
+    "main": "main.cpp:268"
+  },
+  "aliases": [
+    "Japanese minimalist interior",
+    "washitsu",
+    "tea house architecture",
+    "shoji light"
+  ],
+  "simple": true,
+  "number": 596,
+  "id": "149d",
+  "title": "Japanese minimalism",
+  "encodedTitle": "Japanese minimalism · Two shoji screens slide apart to frame a maple. A red leaf settles on the tatami beside the tea bowl.",
+  "crf": 15,
+  "poster": 92,
+  "entry": {
+    "keep": "Keep the low viewpoint, dark structural frame and one area of much stronger colour beyond the screens.",
+    "change": "Change the garden, season and foreground vessel while preserving the empty span of floor.",
+    "shared": "Mesh in space.hpp and Stage in studio.hpp keep the screens and garden in one camera while a separate garden pass supplies the paper shadows.",
+    "start": "main.cpp:18",
+    "main": "main.cpp:268"
+  },
+  "collection": "Architecture",
+  "mechanism": "A dark timber grid divides the pale light. As the centre opens, the garden becomes the largest composition in the room.",
+  "risk": "Watch the opening and the bright patch on the floor together. Changing the gap should move the edges of the light along the mat.",
+  "sha256": "e73b602d67cfc230644c62f3c79f3eefe56f11f5c93a15204371fb7f2f700e8d",
+  "sourceSha256": "d3929bd34d733fa9eb8c7121fb2ed27d06157f7c5a890678265e4c6993d06d86"
+}

@@ -1,0 +1,109 @@
+#pragma once
+#include "science.hpp"
+struct Ink {
+ int c;float gloss;
+ Ink(int col=0xffffff,float shine=.12f):c(col),gloss(shine){}
+};
+struct Vertex {V p,n;};
+struct Face {Vertex a,b,c;Ink ink;};
+struct Model {
+ Frame f={}; vector<Face> triangles;
+ Vertex vertex(V p,V n){return {f(p),f.v(n)};}
+ void quad(Vertex a,Vertex b,Vertex c,Vertex d,Ink ink){
+   triangles.push_back({a,b,c,ink});triangles.push_back({a,c,d,ink});
+ }
+ void plane(V p,V dx,V dy,Ink ink){
+    V n=unit(cross(dx,dy));
+    quad(vertex(p,n),vertex(p+dx,n),vertex(p+dx+dy,n),vertex(p+dy,n),ink);
+ }
+ template<class Fn> void surface(int nu,int nv,Ink ink,Fn fn){
+    vector<Vertex> row(nu+1);
+    for(int j=0;j<=nv;j++){Vertex left={},prev={};
+       for(int i=0;i<=nu;i++){
+          Vertex pt=fn(i,j),up=row[i];
+          if(i&&j)quad(left,pt,up,prev,ink);
+          prev=up;left=row[i]=pt;
+       }
+    }
+ }
+ void box(V p,V size,Ink ink,float r=0,int k=2){
+    V h=size*.5f; r=min(r,min({h.x,h.y,h.z}));V inner=h-ONE*r;
+    int N=r>0?2*k+1:1;
+    for(int axis=0;axis<3;axis++)for(int sign:{-1,1}){
+       int b=(axis+1)%3,c=(axis+2)%3;
+       surface(N,N,ink,[&](int i,int j){
+          V n={},q={};n[axis]=sign;q[axis]=inner[axis]*sign;
+          q[b]=inner[b]*(i*2<N?-1:1);q[c]=inner[c]*(j*2<N?-1:1);
+          if(r>0){
+             n[b]=tanf((i<=k?i-k:i-k-1)*PI/(4*k));
+             n[c]=tanf((j<=k?j-k:j-k-1)*PI/(4*k));
+             n=unit(n);
+          }
+          return vertex(p+q+n*r,n);
+       });
+    }
+ }
+ void beam(V a,V b,float width,float depth,Ink ink,V side=Z,float r=0){
+    V x=unit(b-a),y=unit(cross(side,x)),z=cross(x,y);
+    Frame old=f;f=old*Frame{(a+b)*.5f,x,y,z}; box({}, {len(b-a),width,depth},ink,r); f=old;
+ }
+ void orb(V p,V r,Ink ink,int n=24){
+    int k=n/2;
+    surface(n,k,ink,[&](int i,int j){
+       float a=2*PI*i/n,h=PI*(j/float(k)-.5f);
+       V d={cosf(a)*cosf(h),sinf(h),sinf(a)*cosf(h)};
+       return vertex(p+d*r,unit({d.x/r.x,d.y/r.y,d.z/r.z}));
+    });
+ }
+ // Piecewise lathe profile. Annular steps and shoulders keep distinct normals.
+ struct Profile {float y,r;};
+ void turn(V a,V axis,Ink ink,const vector<Profile>& pts,int n=32){
+    V x=arbitrary(axis),z=cross(x,axis); vector<V> ring(n+1);
+    for(int i=0;i<=n;i++){float u=i*2*PI/n;ring[i]=x*cosf(u)+z*sinf(u);}
+    for(int j=1;j<int(pts.size());j++){
+       auto l=pts[j-1],h=pts[j];float dy=h.y-l.y,dr=h.r-l.r,scale=1/sqrtf(max(1e-14f,dy*dy+dr*dr));
+       auto sample=[&](Profile k,V d){return vertex(a+axis*k.y+d*k.r,(d*dy-axis*dr)*scale);};
+       Vertex va=sample(l,ring[0]),vb=sample(h,ring[0]);
+       for(int i=1;i<=n;i++){Vertex vc=sample(h,ring[i]),vd=sample(l,ring[i]);quad(va,vb,vc,vd,ink);va=vd;vb=vc;}
+    }
+ }
+ void cyl(V a,V b,float r,Ink ink,int n=24,float top=-1){
+    float h=len(b-a); if(h<.00001f)return;
+    turn(a,(b-a)/h,ink,{{0,0},{0,r},{h,top<0?r:top},{h,0}},n);
+ }
+ void torus(V p,V a,float R,float r,Ink ink,int n=40,int m=10){
+    V x=arbitrary(a),z=cross(x,a);
+    surface(n,m,ink,[&](int i,int j){float u=i*2*PI/n,t=j*2*PI/m;V v=x*cosf(u)+z*sinf(u),w=v*cosf(t)+a*sinf(t);return vertex(p+v*R+w*r,w);});
+ }
+};
+constexpr float emptyZ=-1e6f;
+struct Target {
+ Lens lens;
+ int w,h;
+ vector<float> d;
+ vector<V> norm;
+ vector<Ink> col;
+ Target(Lens l,bool shadow=false):lens(l),w(l.w),h(l.h),d(w*h,emptyZ),norm(shadow?0:w*h),col(shadow?0:w*h){}
+ template<bool depthOnly=false> void draw(const Model& scene){
+    for(auto &t:scene.triangles){
+       V a=lens.project(t.a.p),b=lens.project(t.b.p),c=lens.project(t.c.p);
+       int x0=max(0,int(ceilf(min({a.x,b.x,c.x})-.5f))),x1=min(w-1,int(floorf(max({a.x,b.x,c.x})-.5f)));
+       int y0=max(0,int(ceilf(min({a.y,b.y,c.y})-.5f))),y1=min(h-1,int(floorf(max({a.y,b.y,c.y})-.5f)));
+       if(x0>x1||y0>y1)continue;
+       V e=b-a,g=c-a;float det=e.x*g.y-e.y*g.x;
+       if(fabsf(det)<1e-7f)continue;
+       float gu=g.y/det,gv=-g.x/det,hu=-e.y/det,hv=e.x/det;
+       V dn=t.b.n-t.a.n,dm=t.c.n-t.a.n;
+       for(int y=y0;y<=y1;y++){
+          float dv=(y+.5f-a.y);
+          for(int x=x0,idx=y*w+x0;x<=x1;x++,idx++){
+             float du=x+.5f-a.x,u=du*gu+dv*gv,v=du*hu+dv*hv;
+             if(min(u,v)<-1.e-5f||u+v>1.00001f)continue;
+             float z=a.z+u*e.z+v*g.z; if(z<=d[idx])continue;
+             d[idx]=z;
+             if constexpr (!depthOnly){norm[idx]=unit(t.a.n+dn*u+dm*v); col[idx]=t.ink;}
+          }
+       }
+    }
+ }
+};

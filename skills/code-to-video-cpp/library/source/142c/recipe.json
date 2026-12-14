@@ -1,0 +1,72 @@
+{
+  "style": "Epic moonlit silhouette",
+  "action": "A stag as tall as a hill lifts its antlers out of the firs, scattering birds as its breath catches the moonlight.",
+  "look": "Cinematic",
+  "subjects": [
+    "Animals",
+    "Land & sky",
+    "Birds"
+  ],
+  "aliases": [
+    "moonlit creature",
+    "epic scale",
+    "giant stag",
+    "nocturne",
+    "silhouette lighting"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Reveal",
+    "light": "Backlit",
+    "tags": [
+      "moonlight",
+      "silhouette",
+      "antlers",
+      "fir forest",
+      "backlight",
+      "giant creature",
+      "fog",
+      "breath",
+      "long lens",
+      "scale cues"
+    ],
+    "signature": "A single dark contour turns against a vast pale disc. Tiny windows and a startled flock put a familiar scale beneath the silhouette.",
+    "form": "Sweep the neck up from the shoulders and pivot the jaw and branching crown around the skull. Keep the tree lines at several real depths between the subject and the lens.",
+    "surface": "Allow only a few glints on the brow and resolve individual guard hairs in the silver edge. Animate a thin plume from the moving muzzle.",
+    "optics": "Frame a cool mottled moon on a long lens and let banks of mist veil the lower body. Keep the light in the windows small and warm.",
+    "timing": "Start with an ambiguous fork above the trees. Prick the ears before the shoulder rises, open the jaw at the crest and leave the vapour drifting as the head comes down.",
+    "frame": 69,
+    "check": "Cover the windows and flock, then bring them back. If the stag looks ordinary in both views, separate the scales and lower the tree line.",
+    "bypass": "Front fill restores modelling inside the outline",
+    "source": "stag.hpp Stag::model and Stag::antler, ridge.hpp ridgeLine and flock, main.cpp moon and fog."
+  },
+  "adapt": {
+    "keep": "Keep an almost unlit subject over a luminous field and one point of familiar scale in front.",
+    "change": "Replace the neck sweep and forked crown with the silhouette and delayed gesture of another creature.",
+    "shared": "The long lens places the hills, moving body and flock in one depth buffer before the fog softens their edges.",
+    "start": "stag.hpp:14",
+    "main": "main.cpp:112"
+  },
+  "number": 567,
+  "id": "142c",
+  "title": "Epic moonlit silhouette",
+  "encodedTitle": "Epic moonlit silhouette · A stag as tall as a hill lifts its antlers out of the firs, scattering birds as its breath catches the moonlight.",
+  "crf": 15,
+  "poster": 69,
+  "entry": {
+    "keep": "Keep an almost unlit subject over a luminous field and one point of familiar scale in front.",
+    "change": "Replace the neck sweep and forked crown with the silhouette and delayed gesture of another creature.",
+    "shared": "The long lens places the hills, moving body and flock in one depth buffer before the fog softens their edges.",
+    "start": "stag.hpp:14",
+    "main": "main.cpp:112"
+  },
+  "collection": "Cinematography",
+  "mechanism": "A single dark contour turns against a vast pale disc. Tiny windows and a startled flock put a familiar scale beneath the silhouette.",
+  "risk": "Cover the windows and flock, then bring them back. If the stag looks ordinary in both views, separate the scales and lower the tree line.",
+  "sha256": "96e967b1a5b2861ba731a9767687bbd82eac69c6382ab4b860e0cc6cc268409f",
+  "sourceSha256": "2ba3a537e09fece1755394cfd03b0b52a1b07b50abacc9234ed36dcdf5792266"
+}

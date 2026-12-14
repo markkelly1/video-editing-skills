@@ -1,0 +1,72 @@
+{
+  "style": "Inflatable typography",
+  "action": "A crumpled red U and P fill with air. The P floats up, pulls the thread tight and lifts the U after it.",
+  "look": "Graphic design",
+  "subjects": [
+    "Objects"
+  ],
+  "aliases": [
+    "balloon lettering",
+    "foil balloons",
+    "pneumatic typography",
+    "inflated letters",
+    "balloon type",
+    "puffy type"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Follow",
+    "movement": "Growth",
+    "light": "Studio",
+    "tags": [
+      "typography",
+      "inflatable",
+      "foil balloons",
+      "lettering",
+      "red",
+      "tether",
+      "inflation",
+      "crumpled foil",
+      "softbox",
+      "lift",
+      "air pressure"
+    ],
+    "signature": "Two sheets of glossy red film swell from a shared outline. Broad white reflections replace the small, broken ones as pressure smooths the faces. A fine lip remains around every curve.",
+    "form": "Sweep each stroke along a letter skeleton. Pair a front and back skin, join them at a narrow uninflated weld and preserve the inner opening of the P. Tuck a brass eyelet into each tab.",
+    "surface": "Let loose film buckle in depth and gather fine wrinkles close to the weld. Use long white studio panels that reflect around the rounded faces without drowning the red.",
+    "optics": "Start just above the floor. Follow the rising pair and soften their shadows with height so the gap under each letter stays visible.",
+    "timing": "Inflate the P slightly ahead of the U. Let the cord hang in a deep curve until its ends reach the full thread length, then carry the U upward with a small roll and a shared bob.",
+    "frame": 119,
+    "check": "Track the lower curve of the U as the P takes off. The U must stay grounded until the thread straightens, with no stretch afterward. Watch the opening of the P for pinching.",
+    "bypass": "Rigid lettering with an even gloss",
+    "source": "skins.hpp Skin::channel, point, attach and Balloons::tether with main.cpp lacquer and floatUp"
+  },
+  "adapt": {
+    "keep": "Keep the paired skins, narrow welded outline, pressure-dependent wrinkles and a reflected studio panel.",
+    "change": "Replace the letter skeletons in Skin::channel, open up tight counters and put the eyelets on opposing edges of the new forms.",
+    "shared": "Each skin finds its own lowest point before the fixed thread length determines when the second letter must leave the ground.",
+    "start": "skins.hpp:17",
+    "main": "main.cpp:64"
+  },
+  "number": 625,
+  "id": "157a",
+  "title": "Inflatable typography",
+  "encodedTitle": "Inflatable typography · A crumpled red U and P fill with air. The P floats up, pulls the thread tight and lifts the U after it.",
+  "crf": 14,
+  "poster": 119,
+  "entry": {
+    "keep": "Keep the paired skins, narrow welded outline, pressure-dependent wrinkles and a reflected studio panel.",
+    "change": "Replace the letter skeletons in Skin::channel, open up tight counters and put the eyelets on opposing edges of the new forms.",
+    "shared": "Each skin finds its own lowest point before the fixed thread length determines when the second letter must leave the ground.",
+    "start": "skins.hpp:17",
+    "main": "main.cpp:64"
+  },
+  "collection": "Graphics",
+  "mechanism": "Two sheets of glossy red film swell from a shared outline. Broad white reflections replace the small, broken ones as pressure smooths the faces. A fine lip remains around every curve.",
+  "risk": "Track the lower curve of the U as the P takes off. The U must stay grounded until the thread straightens, with no stretch afterward. Watch the opening of the P for pinching.",
+  "sha256": "f259f8dfbf2f128e2310c8d34c76cd5216265ab6cc84135cdbb22ffde91fa997",
+  "sourceSha256": "45614ea762e2174c639e757defd0f2063c38d53748904aa56b929e5de9f60318"
+}

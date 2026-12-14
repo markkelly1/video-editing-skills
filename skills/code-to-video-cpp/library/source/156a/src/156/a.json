@@ -1,0 +1,74 @@
+{
+  "style": "Editorial double exposure",
+  "action": "A bear walks with a pine forest in its coat and tips its nose up as a flock escapes over its shoulder.",
+  "look": "Graphic design",
+  "subjects": [
+    "Animals",
+    "Land & sky",
+    "Birds"
+  ],
+  "aliases": [
+    "double exposure portrait",
+    "animal silhouette landscape",
+    "photomontage",
+    "multiple exposure",
+    "forest bear"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Dreamlike",
+    "scale": "Landscape",
+    "camera": "Track",
+    "movement": "Flight",
+    "light": "Backlit",
+    "tags": [
+      "double exposure",
+      "editorial",
+      "wildlife",
+      "silhouette",
+      "forest",
+      "mist",
+      "parallax",
+      "bear",
+      "flock",
+      "pine ridge",
+      "sunrise",
+      "photomontage"
+    ],
+    "signature": "A landscape keeps its own horizon inside a walking animal. Echo the curve of its back with the ridges and let one element of the second exposure cross the outline.",
+    "form": "Loft the animal through sections at the hips, shoulders and muzzle. Fit tapered locks to the moving skin and plant the paws in turn. Model a separate valley with five ranks of conifers.",
+    "surface": "Reserve the darkest fur for the feet, nose and ears. Fade the second exposure into the coat at grazing angles and leave a fleck of amber in the eye.",
+    "optics": "Track beside the animal while the forest camera passes close to the first trees. Let blue haze accumulate with distance and keep the sun behind the last ridge.",
+    "timing": "Let the birds rise through the trees one after another as the bear slows down. Tilt the head to follow the last wings out into open space.",
+    "frame": 124,
+    "check": "Watch the feet against the trees and follow the muzzle through the head lift. The forest must neither pitch with the head nor spill across the face. Only the birds should break free.",
+    "bypass": "Dark animal alone on warm paper",
+    "source": "main.cpp Bear::loft, paw and doubleExposure with forest.hpp Forest::stand and birds"
+  },
+  "adapt": {
+    "keep": "Keep a broad moving silhouette, two independent lenses and one small crossing of the contour.",
+    "change": "Replace the body sections in Bear and recompose the distant sun and flight path around the new shoulder line.",
+    "shared": "Each lens renders its own depth and surface before the animal normals and the landscape material select the exposure.",
+    "start": "main.cpp:85",
+    "main": "main.cpp:182"
+  },
+  "number": 621,
+  "id": "156a",
+  "title": "Editorial double exposure",
+  "encodedTitle": "Editorial double exposure · A bear walks with a pine forest in its coat and tips its nose up as a flock escapes over its shoulder.",
+  "crf": 14,
+  "poster": 124,
+  "entry": {
+    "keep": "Keep a broad moving silhouette, two independent lenses and one small crossing of the contour.",
+    "change": "Replace the body sections in Bear and recompose the distant sun and flight path around the new shoulder line.",
+    "shared": "Each lens renders its own depth and surface before the animal normals and the landscape material select the exposure.",
+    "start": "main.cpp:85",
+    "main": "main.cpp:182"
+  },
+  "collection": "Cinematography",
+  "mechanism": "A landscape keeps its own horizon inside a walking animal. Echo the curve of its back with the ridges and let one element of the second exposure cross the outline.",
+  "risk": "Watch the feet against the trees and follow the muzzle through the head lift. The forest must neither pitch with the head nor spill across the face. Only the birds should break free.",
+  "sha256": "537c6fb46f860ab69233ab4430ae834f5383677cbc2c193be7de9bc82effd88f",
+  "sourceSha256": "20d6996bd85ad3ec502dee0ac21010e619fc2d133172988d6aba60bc577054f1"
+}

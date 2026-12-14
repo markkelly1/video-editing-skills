@@ -1,0 +1,71 @@
+{
+  "style": "Y2K liquid chrome lettering",
+  "action": "A drop of silver pulls free from the f in fizz, bounces into place above the i and sends a ripple through both z’s.",
+  "look": "Graphic design",
+  "subjects": [
+    "Objects"
+  ],
+  "aliases": [
+    "inflated chrome typography",
+    "mercury bubble letters",
+    "reflective silver wordmark",
+    "2000s pop logo",
+    "liquid metal",
+    "millennium type"
+  ],
+  "simple": false,
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Release",
+    "light": "Reflected",
+    "tags": [
+      "typography",
+      "Y2K",
+      "logo",
+      "chrome",
+      "sky blue",
+      "bubble letters",
+      "reflection cards",
+      "italic",
+      "glints",
+      "metal droplet"
+    ],
+    "signature": "Round italic strokes carry a dark horizon between broad white softboxes. Pink and blue kicks bend back through the joins as the letters turn.",
+    "form": "Weld tapered capsules onto a quarter torus at the hook. Shear all four solids together, then bow the arms and warp the depth slightly to keep the chrome moving across long strokes.",
+    "surface": "Use the same polished silver for both the body and the drop. Trace a second, softer reflection in the neighbouring letters and let the sharpest lamp flare through a four-point star filter.",
+    "optics": "Swing a long lens a few degrees about the baseline and widen gently to admit the arc of the bead. Keep the sky sweep lighter than the bands in the metal.",
+    "timing": "Let the bead strain against the hook until frame 44. Flatten it over the i at 78, send the recoil rightwards and leave the last second clear for the word.",
+    "frame": 123,
+    "check": "Can you see air between the hook and the dot after the bounce? Check each narrow gap at thumbnail size and make sure the star glints ride the silver.",
+    "bypass": "Plain grey balloon type with static highlights",
+    "source": "In main.cpp, Alloy builds the strokes, sdf welds them, studio sets the cards and expose filters the specular peaks."
+  },
+  "adapt": {
+    "keep": "Keep a broad dark reflection across the middle of each swollen stroke and a bright kicker low on the curve.",
+    "change": "Draw new strokes in Alloy, choose a detachable detail and move the glint targets to the new joints.",
+    "shared": "The distance field supplies the silhouette, normal and secondary hits for the moving alloy.",
+    "start": "main.cpp:56",
+    "main": "main.cpp:249"
+  },
+  "number": 523,
+  "id": "131c",
+  "title": "Y2K liquid chrome lettering",
+  "encodedTitle": "Y2K liquid chrome lettering · A drop of silver pulls free from the f in fizz, bounces into place above the i and sends a ripple through both z’s.",
+  "crf": 15,
+  "poster": 123,
+  "entry": {
+    "keep": "Keep a broad dark reflection across the middle of each swollen stroke and a bright kicker low on the curve.",
+    "change": "Draw new strokes in Alloy, choose a detachable detail and move the glint targets to the new joints.",
+    "shared": "The distance field supplies the silhouette, normal and secondary hits for the moving alloy.",
+    "start": "main.cpp:56",
+    "main": "main.cpp:249"
+  },
+  "collection": "Graphics",
+  "mechanism": "Round italic strokes carry a dark horizon between broad white softboxes. Pink and blue kicks bend back through the joins as the letters turn.",
+  "risk": "Can you see air between the hook and the dot after the bounce? Check each narrow gap at thumbnail size and make sure the star glints ride the silver.",
+  "sha256": "9751d99b9bb9a7c6b9ae0d1cb81985b3ca7b72f416213091f0a6930e85689943",
+  "sourceSha256": "b1097beb6a77416f2c99b4cf86c14ab64bbb7d6a525f1deac9298b883be96b10"
+}

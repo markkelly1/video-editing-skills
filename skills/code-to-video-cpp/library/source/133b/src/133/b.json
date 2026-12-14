@@ -1,0 +1,74 @@
+{
+  "style": "Retro mecha anime",
+  "action": "A rescue robot powers up on its launch tower, swings its folded wings out and climbs past the gantry on four blue jets.",
+  "look": "Drawing & print",
+  "subjects": [
+    "Machines",
+    "Transport",
+    "Science & space"
+  ],
+  "aliases": [
+    "super robot",
+    "retro robot animation",
+    "hand painted cel look",
+    "mechanical anime",
+    "mecha launch"
+  ],
+  "simple": false,
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Awe",
+    "scale": "Monumental",
+    "camera": "Pull back",
+    "movement": "Unfold",
+    "light": "Daylight",
+    "tags": [
+      "mecha",
+      "anime",
+      "giant robot",
+      "cel shading",
+      "armour",
+      "mechanical animation",
+      "launch",
+      "thrusters",
+      "gantry",
+      "pistons",
+      "airfoil",
+      "retro"
+    ],
+    "signature": "Break a bold three-colour silhouette into mitred armour, black intake fields and tight chrome highlights. Interrupt a steady camera retreat with short hydraulic movements and a final bank.",
+    "form": "Build the primary castings from eight-sided bevelled profiles. Nest each secondary joint in the hinge that carries it, then add thin piston sleeves, hatches and cooling fins at a much smaller scale.",
+    "surface": "Cut the enamel into three light levels and reserve the brightest cyan for the moving visor and engines. Ink occlusion edges and let the wide facets meet without an extra line.",
+    "optics": "Start just below collar level and drift around the nearer shoulder. Keep the wings in focus as the tower slides out of shot and roll the lens into the climb.",
+    "timing": "Start the visor scan at frame 9 and delay the head lift until 17. Stagger the wing rotation and pod realignment between 36 and 84. Compress the torso just before the tower falls away.",
+    "frame": 36,
+    "check": "Cover the jets during deployment. Each intake should still turn from its stowed angle to face forward and each engine should hang clear of its arm before ignition.",
+    "bypass": "Round shells with smooth gradients and fixed wings",
+    "source": "main.cpp plate and Stage::run, kite.hpp helm, airfoil and robot, bay.hpp scaffolds"
+  },
+  "adapt": {
+    "keep": "Preserve the bevelled castings, stepped shadows, panel scale changes and staggered hydraulic stops.",
+    "change": "Replace the helmet, shoulders and moving wing pack with a different machine and stage its first useful action against a scale reference.",
+    "shared": "The same parent transforms position the actuators, downturned nozzles and moving jets while the launch clock drives the gantry retreat.",
+    "start": "kite.hpp:207",
+    "main": "main.cpp:119"
+  },
+  "number": 530,
+  "id": "133b",
+  "title": "Retro mecha anime",
+  "encodedTitle": "Retro mecha anime · A rescue robot powers up on its launch tower, swings its folded wings out and climbs past the gantry on four blue jets.",
+  "crf": 17,
+  "poster": 36,
+  "entry": {
+    "keep": "Preserve the bevelled castings, stepped shadows, panel scale changes and staggered hydraulic stops.",
+    "change": "Replace the helmet, shoulders and moving wing pack with a different machine and stage its first useful action against a scale reference.",
+    "shared": "The same parent transforms position the actuators, downturned nozzles and moving jets while the launch clock drives the gantry retreat.",
+    "start": "kite.hpp:207",
+    "main": "main.cpp:119"
+  },
+  "collection": "Graphics",
+  "mechanism": "Break a bold three-colour silhouette into mitred armour, black intake fields and tight chrome highlights. Interrupt a steady camera retreat with short hydraulic movements and a final bank.",
+  "risk": "Cover the jets during deployment. Each intake should still turn from its stowed angle to face forward and each engine should hang clear of its arm before ignition.",
+  "sha256": "a7a10015d92e6759f6b609db1872a1925398afd5be34dc45259335c81d4887e5",
+  "sourceSha256": "3105143d7e2d412f9ad528365a1098b647767ed07dfc52b8e851f527158c9f66"
+}

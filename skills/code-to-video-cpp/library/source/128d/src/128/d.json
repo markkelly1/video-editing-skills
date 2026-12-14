@@ -1,0 +1,75 @@
+{
+  "style": "LiDAR point cloud",
+  "action": "A red tram clears the crossing and a parcel cyclist swings across the rails into the next sweep of blue light.",
+  "look": "Scientific imaging",
+  "subjects": [
+    "Transport",
+    "People",
+    "Architecture"
+  ],
+  "recipe": {
+    "family": "Science",
+    "mood": "Kinetic",
+    "scale": "Street",
+    "camera": "Follow",
+    "movement": "Reveal",
+    "light": "False colour",
+    "tags": [
+      "laser scanning",
+      "LiDAR",
+      "3D point cloud",
+      "range sensing",
+      "tram",
+      "street",
+      "cyclist",
+      "scan rings",
+      "parcel delivery",
+      "urban survey"
+    ],
+    "signature": "Curved rows of bright returns pick out the kerb, windows and spokes. Moving to one side exposes dark gaps where the scanner could not see.",
+    "form": "Build an entire street around two crossing trajectories. Use a depth buffer at the scanner to find the first hit along each beam at fixed angular intervals.",
+    "surface": "Place an individual point at every successful measurement. Combine coloured reflectance with height and range, dropping more returns from distant surfaces.",
+    "optics": "Separate the taking lens from the scanner. Keep the two close enough to recognise the subject and far enough apart to see the blind patch move behind each wheel.",
+    "timing": "Let the tram accelerate through the first sweep. Shift attention to the rider as the last door clears, then descend beside the front wheel.",
+    "frame": 125,
+    "check": "Look between the spokes and below the kerb. The rings must open out along the road and the empty wedges must move relative to the objects that cast them.",
+    "bypass": "Solid street seen directly through the taking lens",
+    "source": "main.cpp Sweep::lidar and Sweep::deposit with Town::tram in shapes.hpp and Bicycle::person in rider.hpp"
+  },
+  "adapt": {
+    "keep": "Keep separate camera and scanner poses and preserve the empty space around missing returns in Sweep::lidar.",
+    "change": "Replace the street and its traffic in Sweep::draw, then follow a second subject as it enters the line of sight.",
+    "shared": "film.hpp handles perspective and nearest depth while shapes.hpp builds closed surfaces for the measuring beams.",
+    "start": "main.cpp:63",
+    "main": "main.cpp:75"
+  },
+  "aliases": [
+    "lidar scan",
+    "laser point cloud",
+    "ray scan",
+    "3d scanning",
+    "mobile mapping",
+    "depth points",
+    "pointcloud",
+    "point cloud city"
+  ],
+  "simple": false,
+  "number": 512,
+  "id": "128d",
+  "title": "LiDAR point cloud",
+  "encodedTitle": "LiDAR point cloud · A red tram clears the crossing and a parcel cyclist swings across the rails into the next sweep of blue light.",
+  "crf": 15,
+  "poster": 125,
+  "entry": {
+    "keep": "Keep separate camera and scanner poses and preserve the empty space around missing returns in Sweep::lidar.",
+    "change": "Replace the street and its traffic in Sweep::draw, then follow a second subject as it enters the line of sight.",
+    "shared": "film.hpp handles perspective and nearest depth while shapes.hpp builds closed surfaces for the measuring beams.",
+    "start": "main.cpp:63",
+    "main": "main.cpp:75"
+  },
+  "collection": "Science",
+  "mechanism": "Curved rows of bright returns pick out the kerb, windows and spokes. Moving to one side exposes dark gaps where the scanner could not see.",
+  "risk": "Look between the spokes and below the kerb. The rings must open out along the road and the empty wedges must move relative to the objects that cast them.",
+  "sha256": "be609b3890e019b355e9b0c07bb16aea21932217d7ef273c276d6b76f10fa1b8",
+  "sourceSha256": "3e84569b3083bea64a634d9a058eb7d5b00a9f7e06d0eeccb9043286554e08fe"
+}

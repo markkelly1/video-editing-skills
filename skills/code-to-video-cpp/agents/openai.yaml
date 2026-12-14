@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code to Video (C++)"
+  short_description: "Find a 3D style or create and review a C++ film"
+  default_prompt: "Use $code-to-video-cpp to find a visual style for my brief and show how to adapt it to my scene."

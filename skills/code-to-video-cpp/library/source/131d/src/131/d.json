@@ -1,0 +1,73 @@
+{
+  "style": "Hand-bent neon script",
+  "action": "Warm light runs through the word Open. A turquoise underline catches a beat later and casts a second stroke across the polished counter.",
+  "look": "Light & glass",
+  "subjects": [
+    "Objects",
+    "Architecture"
+  ],
+  "aliases": [
+    "practical neon sign",
+    "neon lettering",
+    "cursive typography",
+    "retro diner sign",
+    "shop window",
+    "luminous glass tubes",
+    "neon script logo"
+  ],
+  "simple": false,
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Track",
+    "movement": "Reveal",
+    "light": "Emissive",
+    "tags": [
+      "neon",
+      "cursive script",
+      "glass tubing",
+      "signwriting",
+      "practical lighting",
+      "glazed tile",
+      "reflections",
+      "halation",
+      "coral",
+      "turquoise"
+    ],
+    "signature": "A fine hot core sits inside a coloured glass rim. Cool reflections travel across the unlit lengths before the gas catches, then the same stroke appears in the glazed wall and polished counter.",
+    "form": "Sweep round tubes along original cursive centre lines. Raise one run where two strokes cross and fit separate sockets, porcelain insulators and little metal saddles behind each section.",
+    "surface": "Keep the glass edge reflective even when the tube is dim. Integrate the light from the active lengths over the dark tile and break up their reflections in the glaze.",
+    "optics": "Track from the side through a square view until the hardware appears on the other side of the strokes. Keep the counter low enough to catch the underline and the tail of the p.",
+    "timing": "Begin on the lit O, run the warm current down the p and through the remaining loops, then wait half a second before the turquoise stroke catches.",
+    "frame": 110,
+    "check": "Can you trace the separate tubes through the crossing in the O? Follow the turquoise stroke on the counter to check that the reflection follows its ignition and slips with the camera.",
+    "bypass": "A glowing line with no glass or reflected light",
+    "source": "Circuit::open in main.cpp lays out the bends. Glass::cut in glass.hpp traces the tubes and Stage::shoot in main.cpp lights the wall, mirrors the runs and filters the glow."
+  },
+  "adapt": {
+    "keep": "Keep the tube radius constant, leave room for the returns and carry the same electrical cue into both reflective surfaces.",
+    "change": "Redraw the centre lines in Circuit::open, place the glass crossings at different depths and set an ignition delay for each run.",
+    "shared": "The camera, wall reflection and counter reflection use the same capsule intersections and discharge levels.",
+    "start": "main.cpp:62",
+    "main": "main.cpp:257"
+  },
+  "number": 524,
+  "id": "131d",
+  "title": "Hand-bent neon script",
+  "encodedTitle": "Hand-bent neon script · Warm light runs through the word Open. A turquoise underline catches a beat later and casts a second stroke across the polished counter.",
+  "crf": 15,
+  "poster": 110,
+  "entry": {
+    "keep": "Keep the tube radius constant, leave room for the returns and carry the same electrical cue into both reflective surfaces.",
+    "change": "Redraw the centre lines in Circuit::open, place the glass crossings at different depths and set an ignition delay for each run.",
+    "shared": "The camera, wall reflection and counter reflection use the same capsule intersections and discharge levels.",
+    "start": "main.cpp:62",
+    "main": "main.cpp:257"
+  },
+  "collection": "Optics",
+  "mechanism": "A fine hot core sits inside a coloured glass rim. Cool reflections travel across the unlit lengths before the gas catches, then the same stroke appears in the glazed wall and polished counter.",
+  "risk": "Can you trace the separate tubes through the crossing in the O? Follow the turquoise stroke on the counter to check that the reflection follows its ignition and slips with the camera.",
+  "sha256": "e69f89540f2b72512654eb22e98474acf3d365ccf6925ae44d0acbb704adf6fc",
+  "sourceSha256": "abc377814f8fb9ac9eee055ce62b506cd6dbd63320379d0ca89c55d7c46b3250"
+}

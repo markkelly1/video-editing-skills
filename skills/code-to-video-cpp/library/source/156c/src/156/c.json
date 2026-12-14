@@ -1,0 +1,73 @@
+{
+  "style": "Gold foil stationery",
+  "action": "A brass stamp lifts and the foil curls away from a green card. A glint travels from the swallow’s forked tail to its beak.",
+  "look": "Handcrafted",
+  "subjects": [
+    "Objects",
+    "Birds"
+  ],
+  "aliases": [
+    "gold foil stamping",
+    "hot foil blocking",
+    "metallic stationery",
+    "luxury print",
+    "foil debossing",
+    "gold leaf"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Print",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Overhead",
+    "movement": "Reveal",
+    "light": "Reflected",
+    "tags": [
+      "stationery",
+      "gold foil",
+      "hot stamping",
+      "brass die",
+      "metallic paper",
+      "swallow",
+      "deep green",
+      "debossing",
+      "letterpress",
+      "print finishing",
+      "foil transfer"
+    ],
+    "signature": "The foil leaves a fine metallic impression in dark, textured stock. A moving bank of light passes along the gold while the paper holds its diffuse colour.",
+    "form": "Derive the raised brass tool, compressed paper surface and missing metal on the carrier from a single engraving. Form a cylindrical peel with a straight, tangential free end.",
+    "surface": "Cut the shoulders of the recess just wide enough for a thin rim reflection. Keep the paper fibrous, the foil glossy and the unused metal a softer satin.",
+    "optics": "Look across the thick card edge as the die rises. Ease towards the normal to read the engraving and soften the shadow in proportion to the distance of the casting surface.",
+    "timing": "Lift the die clear before feeding the carrier from left to right. Hold the finished card through the full sweep of the reflected light.",
+    "frame": 120,
+    "check": "Watch the released film at the tip of the wing. Its opening should match the mark below, including the narrow channels, with a cast shadow that softens as the film lifts.",
+    "bypass": "Matte bird printed flush with green stock",
+    "source": "die.hpp Swallow, Die::shape and Die::impression, main.cpp Press::head, Press::peel and metal, diffusion.hpp BedShadow"
+  },
+  "adapt": {
+    "keep": "Keep one engraving for the tool and both halves of the transfer, with brilliant reflection confined to the metal.",
+    "change": "Replace the swallow with closed contours for a monogram or botanical emblem and size the brass plate to clear every extremity.",
+    "shared": "Die computes the signed edge distances once and clips each of the three meshes at the same crossing points.",
+    "start": "die.hpp:18",
+    "main": "main.cpp:144"
+  },
+  "number": 623,
+  "id": "156c",
+  "title": "Gold foil stationery",
+  "encodedTitle": "Gold foil stationery · A brass stamp lifts and the foil curls away from a green card. A glint travels from the swallow’s forked tail to its beak.",
+  "crf": 14,
+  "poster": 120,
+  "entry": {
+    "keep": "Keep one engraving for the tool and both halves of the transfer, with brilliant reflection confined to the metal.",
+    "change": "Replace the swallow with closed contours for a monogram or botanical emblem and size the brass plate to clear every extremity.",
+    "shared": "Die computes the signed edge distances once and clips each of the three meshes at the same crossing points.",
+    "start": "die.hpp:18",
+    "main": "main.cpp:144"
+  },
+  "collection": "Print",
+  "mechanism": "The foil leaves a fine metallic impression in dark, textured stock. A moving bank of light passes along the gold while the paper holds its diffuse colour.",
+  "risk": "Watch the released film at the tip of the wing. Its opening should match the mark below, including the narrow channels, with a cast shadow that softens as the film lifts.",
+  "sha256": "2802551d910330196817f318e041a5c23e9d5dc31bc9d0e3dafac5e42eed20eb",
+  "sourceSha256": "0d4e939b237de9bf2d85cad6b4b114bfe3b7b987b2ff233894ef58e9003d97a8"
+}

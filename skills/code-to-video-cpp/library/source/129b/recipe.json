@@ -1,0 +1,73 @@
+{
+  "style": "Pierced modernist sculpture",
+  "action": "A pale stone loop turns past a bronze one until the setting sun shines through both openings.",
+  "look": "Sculpture & relief",
+  "subjects": [
+    "Objects",
+    "Land & sky"
+  ],
+  "simple": true,
+  "aliases": [
+    "pierced stone sculpture",
+    "abstract sculpture",
+    "organic modernism",
+    "carved limestone",
+    "negative space sculpture",
+    "patinated bronze"
+  ],
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Quiet",
+    "scale": "Monumental",
+    "camera": "Push in",
+    "movement": "Turn",
+    "light": "Sunset",
+    "tags": [
+      "pierced sculpture",
+      "limestone",
+      "negative space",
+      "modernism",
+      "sculpture garden",
+      "bronze",
+      "verdigris",
+      "sunset",
+      "abstract form",
+      "sea",
+      "aperture"
+    ],
+    "signature": "The view through the hollow carries as much weight as the surrounding mass. Two changing rims finally enclose a single disk of light.",
+    "form": "Pair an outer contour with an off-centre inner curve. Join corresponding points with unequal rounded sections and offset a second pierced volume behind the first.",
+    "surface": "Carry long beds of lime and small pits through the stone in object coordinates. Sink blue-green patina into the bronze and let its thin edges catch the warm sky.",
+    "optics": "Keep the horizon low and the distant sun almost still. Rake a broad warm source across the inner walls and soften the shadows along each tangent plane.",
+    "timing": "Turn the whole plinth through about sixty degrees over six seconds. Uncover the sun from the left lip of the smaller opening and slow down as the rings nest.",
+    "frame": 134,
+    "check": "Hide the sun and look for separate strips of sky inside both bores. If they close together too early, increase the separation along the viewing axis.",
+    "bypass": "Fill both openings with solid material",
+    "source": "main.cpp carve, Coast::sculpture and Coast::shade"
+  },
+  "adapt": {
+    "keep": "Keep unequal bores with thick, rounded returns and one small focus of light beyond both.",
+    "change": "Replace the paired contours in carve and tune their depth separation and final line of sight.",
+    "shared": "The same rotating group supplies the visible meshes, the light pass and the moving pedestal shadows.",
+    "start": "main.cpp:11",
+    "main": "main.cpp:154"
+  },
+  "number": 514,
+  "id": "129b",
+  "title": "Pierced modernist sculpture",
+  "encodedTitle": "Pierced modernist sculpture · A pale stone loop turns past a bronze one until the setting sun shines through both openings.",
+  "crf": 17,
+  "poster": 134,
+  "entry": {
+    "keep": "Keep unequal bores with thick, rounded returns and one small focus of light beyond both.",
+    "change": "Replace the paired contours in carve and tune their depth separation and final line of sight.",
+    "shared": "The same rotating group supplies the visible meshes, the light pass and the moving pedestal shadows.",
+    "start": "main.cpp:11",
+    "main": "main.cpp:154"
+  },
+  "collection": "Sculpture",
+  "mechanism": "The view through the hollow carries as much weight as the surrounding mass. Two changing rims finally enclose a single disk of light.",
+  "risk": "Hide the sun and look for separate strips of sky inside both bores. If they close together too early, increase the separation along the viewing axis.",
+  "sha256": "f022abe15231edf1a40eac84e8a9175dbce22fe54f9e2653ee0ae2cdc88262f5",
+  "sourceSha256": "e438163f7bc5e8c6baa63d88d144b2a7d084a480f3c80b9031a163ca57cb858f"
+}

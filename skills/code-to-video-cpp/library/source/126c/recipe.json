@@ -1,0 +1,80 @@
+{
+  "style": "Wet streets at night",
+  "action": "A red tram sweeps its headlamp across a flooded crossing, then the signal turns green.",
+  "look": "Naturalistic",
+  "subjects": [
+    "Transport",
+    "Architecture",
+    "Water & sea life"
+  ],
+  "aliases": [
+    "hyperrealistic wet city night",
+    "photorealistic night photography",
+    "rainy city street",
+    "neon signs reflected in puddles",
+    "streetcar",
+    "wet asphalt",
+    "rain at night",
+    "urban realism"
+  ],
+  "simple": false,
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Dreamlike",
+    "scale": "Street",
+    "camera": "Locked",
+    "movement": "Turn",
+    "light": "Night",
+    "tags": [
+      "night photography",
+      "rain",
+      "reflection",
+      "wet pavement",
+      "neon",
+      "tram",
+      "railway",
+      "traffic lights",
+      "headlight",
+      "asphalt",
+      "street photography",
+      "urban",
+      "puddles",
+      "city lights",
+      "realism"
+    ],
+    "signature": "A headlamp pulls a broken column of gold through long streaks of red and turquoise on rain-blackened asphalt.",
+    "form": "Build a deep street with shop windows set back from the kerb and small signs projecting out above the road. Carry the vehicle on a pair of wheel assemblies following the same curve as the rails.",
+    "surface": "Keep aggregate, worn paint and polished steel fixed in world space. Vary the thickness of standing water over the aggregate and disturb the puddles with expanding rings.",
+    "optics": "Pair a lens 63 cm above the road with a virtual lens equally far below it. Filter the lower view through the local water slope and spread each reflection vertically in proportion to roughness.",
+    "timing": "Let the headlight approach almost head-on for two seconds before its reflection swings left. Clear the crossing by five seconds, then change the signal and its reflection together.",
+    "frame": 76,
+    "check": "Follow the headlamp over the stripes. The glow should break over the paint and lengthen again in water, with the wheels still planted on the rails.",
+    "bypass": "Dry tarmac under the same lights",
+    "source": "main.cpp Night::buildAsphalt, Night::road and Night::expose, with Car::render in coach.hpp and rainRipple in rain.hpp"
+  },
+  "adapt": {
+    "keep": "Keep the matched shutter samples in Night::expose and bind the moving source to the same body in both cameras.",
+    "change": "Replace Car::render in coach.hpp, then move the source and contact patches in Night::road to match the new vehicle.",
+    "shared": "film.hpp supplies the triangle rasteriser and buffers, city.hpp places lights and tracks, and blocks.hpp builds the surrounding street.",
+    "start": "coach.hpp:46",
+    "main": "main.cpp:205"
+  },
+  "number": 503,
+  "id": "126c",
+  "title": "Wet streets at night",
+  "encodedTitle": "Wet streets at night · A red tram sweeps its headlamp across a flooded crossing, then the signal turns green.",
+  "crf": 15,
+  "poster": 76,
+  "entry": {
+    "keep": "Keep the matched shutter samples in Night::expose and bind the moving source to the same body in both cameras.",
+    "change": "Replace Car::render in coach.hpp, then move the source and contact patches in Night::road to match the new vehicle.",
+    "shared": "film.hpp supplies the triangle rasteriser and buffers, city.hpp places lights and tracks, and blocks.hpp builds the surrounding street.",
+    "start": "coach.hpp:46",
+    "main": "main.cpp:205"
+  },
+  "collection": "Cinematography",
+  "mechanism": "A headlamp pulls a broken column of gold through long streaks of red and turquoise on rain-blackened asphalt.",
+  "risk": "Follow the headlamp over the stripes. The glow should break over the paint and lengthen again in water, with the wheels still planted on the rails.",
+  "sha256": "4c5d84fcf9df2a094e468716f9afb32114d17c2609b15dc480d307e1a8e6ecf2",
+  "sourceSha256": "273e5f2f8d04483505b640e1776a40b6a8ce87d277a2231a2ecec9d8e2661f9e"
+}

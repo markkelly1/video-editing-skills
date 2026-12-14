@@ -1,0 +1,72 @@
+{
+  "style": "Grisaille illusion painting",
+  "action": "A butterfly alights on a stone swan. The panel turns nearly edge-on and the swan’s deep niche proves to be a painting.",
+  "look": "Painterly",
+  "subjects": [
+    "Birds",
+    "Plants & insects",
+    "Objects"
+  ],
+  "simple": false,
+  "aliases": [
+    "grisaille painting",
+    "painted stone relief",
+    "trompe l'oeil",
+    "monochrome illusion",
+    "faux sculpture"
+  ],
+  "recipe": {
+    "family": "Painting",
+    "mood": "Elegant",
+    "scale": "Room",
+    "camera": "Pull back",
+    "movement": "Turn",
+    "light": "Studio",
+    "tags": [
+      "grisaille",
+      "monochrome",
+      "trompe l'oeil",
+      "stone",
+      "swan",
+      "butterfly",
+      "panel",
+      "varnish",
+      "carving",
+      "illusion"
+    ],
+    "signature": "A carved niche, a pale bird and their deep shadows all share a thin painted surface. A live visitor casts the one shadow that can leave the picture.",
+    "form": "Model the subject in a concave niche with a raised lip. Light that full relief once and keep its luminance in the surface coordinates of a thin wooden panel.",
+    "surface": "Paint the values between warm black and ivory with a slight dry grain. Add a skim of varnish that catches the moving light independently of the painted relief.",
+    "optics": "Light the panel and the butterfly in a second pass. Turn the board almost edge-on so that the insect projects beyond the plane of the painted beak.",
+    "timing": "Bring the insect to rest before the panel turns. Release it at the narrowest view and let it return across the painting as the board swings back.",
+    "frame": 37,
+    "check": "Track the dark shape under the curved neck. It should stay fixed to the painted oval as the separate wing shadow passes over the rim and onto the curtain.",
+    "bypass": "Turn the entire sculpted niche as a solid",
+    "source": "main.cpp Image::swan, Image::niche and Cabinet::mount"
+  },
+  "adapt": {
+    "keep": "Preserve a monochrome sculptural illusion, a visibly thin support and one small coloured object with an independent shadow.",
+    "change": "Rebuild the apparent sculpture in swan, then change the landing coordinates on the panel to match its new silhouette.",
+    "shared": "The first light pass creates the painted values while the second handles only the real panel and visitor.",
+    "start": "main.cpp:9",
+    "main": "main.cpp:200"
+  },
+  "number": 542,
+  "id": "136b",
+  "title": "Grisaille illusion painting",
+  "encodedTitle": "Grisaille illusion painting · A butterfly alights on a stone swan. The panel turns nearly edge-on and the swan’s deep niche proves to be a painting.",
+  "crf": 17,
+  "poster": 37,
+  "entry": {
+    "keep": "Preserve a monochrome sculptural illusion, a visibly thin support and one small coloured object with an independent shadow.",
+    "change": "Rebuild the apparent sculpture in swan, then change the landing coordinates on the panel to match its new silhouette.",
+    "shared": "The first light pass creates the painted values while the second handles only the real panel and visitor.",
+    "start": "main.cpp:9",
+    "main": "main.cpp:200"
+  },
+  "collection": "Painting",
+  "mechanism": "A carved niche, a pale bird and their deep shadows all share a thin painted surface. A live visitor casts the one shadow that can leave the picture.",
+  "risk": "Track the dark shape under the curved neck. It should stay fixed to the painted oval as the separate wing shadow passes over the rim and onto the curtain.",
+  "sha256": "152c85fde26dda0dd2e8cb25a85a6f328a3ee33be75e48a58e1f3d76d468c790",
+  "sourceSha256": "396b456dc5d3c5ba827d900701eff7ae6ddba5685739db2ad634c2d7fae88fd2"
+}

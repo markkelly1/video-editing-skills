@@ -1,0 +1,73 @@
+{
+  "style": "Functionalist industrial design",
+  "action": "An orange switch clicks across a portable radio, the carry handle rises and the tuning dial sweeps past a station before easing back.",
+  "look": "Naturalistic",
+  "subjects": [
+    "Objects",
+    "Machines"
+  ],
+  "aliases": [
+    "minimal industrial design",
+    "modernist product photography",
+    "functionalist product design",
+    "minimal consumer electronics",
+    "mid-century radio"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Materials",
+    "mood": "Quiet",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Turn",
+    "light": "Studio",
+    "tags": [
+      "functionalist",
+      "industrial design",
+      "product photography",
+      "radio",
+      "perforations",
+      "warm grey",
+      "moulded plastic",
+      "tuning dial",
+      "orange switch",
+      "softbox",
+      "minimalism",
+      "handle"
+    ],
+    "signature": "A field of precise holes and a single graduated circle sit on one warm grey shell. Safety orange marks the switch and returns as a pinprick when power reaches the lamp.",
+    "form": "Sweep rounded sections through the mould seam. Place a perforated disc beside a raised fluted dial and centre the short ribbed switch below it.",
+    "surface": "Use a low sheen on the casing and a stronger reflection on the telescopic rails. Trace rays through each grille bore so its shadowed wall changes width as the view turns.",
+    "optics": "Use a broad high key to pick out the lip of the dial and soften its shadow. Ease from a view of the right seam towards the front, keeping both feet visible.",
+    "timing": "Slide the switch in the first second and light the pilot as it seats. Lift both handle rails together, allow one small rebound and sweep the dial beyond its final setting before correcting it.",
+    "frame": 91,
+    "check": "Watch the grille during the camera arc. The felt behind each hole should remain dark as the lip catches the light, and the handle corners should rise together without a seam opening.",
+    "bypass": "Flat shell with painted dots and flush controls",
+    "source": "main.cpp Motion, Radio::shell, handle, tuning, grille and photograph with atelier.hpp Model::surface and Target::draw"
+  },
+  "adapt": {
+    "keep": "Keep a uniform corner family, low-gloss pale surfaces, one repeated functional detail and one coloured control.",
+    "change": "Replace the tuning assembly and grille in Radio::build with the working surfaces of another appliance and retime its response in Motion.",
+    "shared": "A single control clock drives the switch, pilot, handle and dial while the lens follows the rising silhouette.",
+    "start": "main.cpp:147",
+    "main": "main.cpp:249"
+  },
+  "number": 528,
+  "id": "132d",
+  "title": "Functionalist industrial design",
+  "encodedTitle": "Functionalist industrial design · An orange switch clicks across a portable radio, the carry handle rises and the tuning dial sweeps past a station before easing back.",
+  "crf": 14,
+  "poster": 91,
+  "entry": {
+    "keep": "Keep a uniform corner family, low-gloss pale surfaces, one repeated functional detail and one coloured control.",
+    "change": "Replace the tuning assembly and grille in Radio::build with the working surfaces of another appliance and retime its response in Motion.",
+    "shared": "A single control clock drives the switch, pilot, handle and dial while the lens follows the rising silhouette.",
+    "start": "main.cpp:147",
+    "main": "main.cpp:249"
+  },
+  "collection": "Materials",
+  "mechanism": "A field of precise holes and a single graduated circle sit on one warm grey shell. Safety orange marks the switch and returns as a pinprick when power reaches the lamp.",
+  "risk": "Watch the grille during the camera arc. The felt behind each hole should remain dark as the lip catches the light, and the handle corners should rise together without a seam opening.",
+  "sha256": "c73327378fbcd3b6aa98829ee19e8d1a90898eb75c873aada441ecbc33d36a5e",
+  "sourceSha256": "c78a2c9e19031ba10b88daf1938ce2f7ed0a09ded64d8ecce232ebfc507c2fe5"
+}

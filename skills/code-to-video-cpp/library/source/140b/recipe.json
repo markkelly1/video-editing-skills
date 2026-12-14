@@ -1,0 +1,71 @@
+{
+  "style": "Split-screen match cut",
+  "action": "A ping-pong ball bounces off a bat, springs off a boxing glove and lands sunny-side up.",
+  "look": "Graphic design",
+  "subjects": [
+    "Objects",
+    "Sport",
+    "Food & drink"
+  ],
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Impact",
+    "light": "Studio",
+    "tags": [
+      "split screen",
+      "triptych",
+      "match on action",
+      "visual pun",
+      "colour blocking",
+      "table tennis",
+      "boxing glove",
+      "fried egg",
+      "comedy"
+    ],
+    "signature": "Three sets share the same horizon. A single yellow ball crosses both joins and changes its meaning when it lands.",
+    "form": "Give each vertical strip one prop with a clear silhouette and room overhead for the pass. Place the striker, spring and receiver along one continuous trajectory.",
+    "surface": "Contrast stippled rubber, glossy leather and a dark pan against three pastel walls. Keep yellow for the travelling prop and its final double.",
+    "optics": "Match the three long lenses and keep the light at camera left. Render both halves of the passing ball from one clock.",
+    "timing": "Start with two practice bounces. The glove winds down under load before returning the ball, then the pan tips up to show the egg.",
+    "frame": 62,
+    "check": "Step through both joins and the glove compression. The moving circle must stay whole and sit against the glove at the lowest point.",
+    "bypass": "Three separate tabletop demonstrations",
+    "source": "main.cpp uses Beat for the shared flight, Prop::build for each stage and reel for the three-camera print."
+  },
+  "adapt": {
+    "keep": "Keep the shared height, continuous flight and one colour reserved for the passing object.",
+    "change": "Swap the three props and choose a new visual rhyme for the landing.",
+    "shared": "The three cameras use the same mesh renderer in studio.hpp and meet on one supersampled strip.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:228"
+  },
+  "aliases": [
+    "split screen",
+    "three panel",
+    "motion match cut",
+    "visual gag",
+    "comedy triptych"
+  ],
+  "simple": true,
+  "number": 558,
+  "id": "140b",
+  "title": "Split-screen match cut",
+  "encodedTitle": "Split-screen match cut · A ping-pong ball bounces off a bat, springs off a boxing glove and lands sunny-side up.",
+  "crf": 15,
+  "poster": 62,
+  "entry": {
+    "keep": "Keep the shared height, continuous flight and one colour reserved for the passing object.",
+    "change": "Swap the three props and choose a new visual rhyme for the landing.",
+    "shared": "The three cameras use the same mesh renderer in studio.hpp and meet on one supersampled strip.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:228"
+  },
+  "collection": "Graphics",
+  "mechanism": "Three sets share the same horizon. A single yellow ball crosses both joins and changes its meaning when it lands.",
+  "risk": "Step through both joins and the glove compression. The moving circle must stay whole and sit against the glove at the lowest point.",
+  "sha256": "b38fd8cb154de080d0fa8348fa017eeb0c2580471d94ada768cd446280b06d67",
+  "sourceSha256": "1d72ca832dbb45777281c7cc7132647e69eea491ea363212ccf7bb4057c5e7e1"
+}

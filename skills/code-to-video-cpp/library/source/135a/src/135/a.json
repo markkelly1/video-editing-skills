@@ -1,0 +1,71 @@
+{
+  "style": "Soft 3D app icon",
+  "action": "An envelope flips open and a red notification pops out, bobbing into the corner of the blue tile.",
+  "look": "Graphic design",
+  "subjects": [
+    "Objects"
+  ],
+  "simple": true,
+  "aliases": [
+    "3D icon",
+    "clay icon",
+    "puffy app tile",
+    "soft sculpted icon",
+    "claymorphism",
+    "notification animation"
+  ],
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Locked",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "app icon",
+      "silicone",
+      "notification",
+      "envelope",
+      "soft bevel",
+      "unread mail",
+      "satin",
+      "rounded tile",
+      "extruded numeral",
+      "microinteraction"
+    ],
+    "signature": "A pictogram in soft satin relief performs a small trick on its own tile. One bright badge carries the whole change of state.",
+    "form": "Build the pictogram from rounded convex panels over a thick square with 76-unit corners. Model the badge and its number separately so the raised stroke catches light on landing.",
+    "surface": "Use nearly white folds over a two-stop cobalt tile. Roll the highlights off gently and allow a little red light from the badge to colour nearby surfaces.",
+    "optics": "Keep an orthographic view while rocking the tile through a shallow arc. Use a broad area shadow under the relief and a longer blue penumbra behind the tile.",
+    "timing": "Lift the flap between frames 15 and 40. Launch the badge six frames later, let it swell as it clears the pocket and close the flap before the badge lands.",
+    "frame": 113,
+    "check": "Stop as the disc emerges. The near fold must hide its lower edge and the open lid must remain behind it. Check the numeral stays legible through the bank.",
+    "bypass": "Remove bevels and contact shadows",
+    "source": "main.cpp Mail::panel, Mail::envelope, Mail::badge and Mail::shade"
+  },
+  "adapt": {
+    "keep": "Keep the soft panel edges, contrasting notification colour and three distinct shadow depths.",
+    "change": "Replace the envelope panels with another recognisable app symbol and have its moving part release the disc.",
+    "shared": "The board transform carries the relief, the hinge and the disc through one rocking motion.",
+    "start": "main.cpp:45",
+    "main": "main.cpp:126"
+  },
+  "number": 537,
+  "id": "135a",
+  "title": "Soft 3D app icon",
+  "encodedTitle": "Soft 3D app icon · An envelope flips open and a red notification pops out, bobbing into the corner of the blue tile.",
+  "crf": 14,
+  "poster": 113,
+  "entry": {
+    "keep": "Keep the soft panel edges, contrasting notification colour and three distinct shadow depths.",
+    "change": "Replace the envelope panels with another recognisable app symbol and have its moving part release the disc.",
+    "shared": "The board transform carries the relief, the hinge and the disc through one rocking motion.",
+    "start": "main.cpp:45",
+    "main": "main.cpp:126"
+  },
+  "collection": "Graphics",
+  "mechanism": "A pictogram in soft satin relief performs a small trick on its own tile. One bright badge carries the whole change of state.",
+  "risk": "Stop as the disc emerges. The near fold must hide its lower edge and the open lid must remain behind it. Check the numeral stays legible through the bank.",
+  "sha256": "57353957d1f9588641f2938012e947d02038369150647ac813a5dcfe9ceddbad",
+  "sourceSha256": "bcf81d1a0a45a1ed43e65cae4ece483cda5344a332470c316aa9dc9044332b7c"
+}

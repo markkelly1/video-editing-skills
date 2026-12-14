@@ -1,0 +1,7 @@
+__pycache__/
+.film-cache/
+/montage/
+/output/
+*.mov
+*.wav
+*.mxf

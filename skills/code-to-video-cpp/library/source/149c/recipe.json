@@ -1,0 +1,73 @@
+{
+  "style": "Preschool playdough animation",
+  "action": "A blue elephant tosses a red ball from its trunk and catches it on its head as a little beret.",
+  "look": "Handcrafted",
+  "subjects": [
+    "Animals",
+    "Objects"
+  ],
+  "aliases": [
+    "play dough",
+    "playdough",
+    "Play-Doh",
+    "modelling dough",
+    "plasticine",
+    "preschool animation"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Puppetry",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Pull back",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "playdough",
+      "modelling dough",
+      "preschool",
+      "clay animation",
+      "stop motion",
+      "elephant",
+      "toy",
+      "beret",
+      "ball",
+      "hand formed",
+      "primary colours"
+    ],
+    "signature": "Build a toy from thumbed balls, thick rolls and pinched discs. Let a single bright lump change jobs through a press that a small child could imitate.",
+    "form": "Flatten the ear centres and press smaller pink pads into them. Sweep one ridged trunk into a cup, carry the red ball on its lip and compress the same ball against the moving crown.",
+    "surface": "Tuck shallow dents and a few short whorls into the material coordinates. Leave soft dark contact seams between adjacent pieces and a slight roughness in every turned edge.",
+    "optics": "Isolate the blue toy and red ball on a yellow sweep. Ease the camera back just enough to see the entire toss and return for the smile.",
+    "timing": "Expose each model twice. Dip through frame 27, flick the trunk at 41 and flatten the ball between 82 and 89. Delay the little stem and the closed-eye smile.",
+    "frame": 133,
+    "check": "Cover the beret button and watch the red shape alone. It should keep its colour across release and press visibly into the crown before the eyes close.",
+    "bypass": "Rigid toy with a polished bouncing ball",
+    "source": "main.cpp pat, pose, elephant, cap and Stage::material"
+  },
+  "adapt": {
+    "keep": "Keep one primary-colour lump, the pinched seams and the slow anticipation before a quick press.",
+    "change": "Rebuild the animal from broad solids and let a new prop squash into another useful shape.",
+    "shared": "The trunk lip sets the starting contact and the head sets the moving landing surface and cap angle.",
+    "start": "main.cpp:56",
+    "main": "main.cpp:159"
+  },
+  "number": 595,
+  "id": "149c",
+  "title": "Preschool playdough animation",
+  "encodedTitle": "Preschool playdough animation · A blue elephant tosses a red ball from its trunk and catches it on its head as a little beret.",
+  "crf": 17,
+  "poster": 133,
+  "entry": {
+    "keep": "Keep one primary-colour lump, the pinched seams and the slow anticipation before a quick press.",
+    "change": "Rebuild the animal from broad solids and let a new prop squash into another useful shape.",
+    "shared": "The trunk lip sets the starting contact and the head sets the moving landing surface and cap angle.",
+    "start": "main.cpp:56",
+    "main": "main.cpp:159"
+  },
+  "collection": "Puppetry",
+  "mechanism": "Build a toy from thumbed balls, thick rolls and pinched discs. Let a single bright lump change jobs through a press that a small child could imitate.",
+  "risk": "Cover the beret button and watch the red shape alone. It should keep its colour across release and press visibly into the crown before the eyes close.",
+  "sha256": "7f9fb4071b26568b95b50fa8618845e57186f6333c3c0924d75e51e210d87f8d",
+  "sourceSha256": "90f6afeb593257eb908e0c054baa21fa0772efff045b643091ac922f8fcd794c"
+}

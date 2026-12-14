@@ -1,0 +1,75 @@
+{
+  "style": "Volumetric LED sculpture",
+  "action": "A blue kingfisher dives through a sheet of lit dots, catches a gold fish and lifts it clear of two widening rings.",
+  "look": "Light & glass",
+  "subjects": [
+    "Birds",
+    "Water & sea life",
+    "Objects"
+  ],
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Dreamlike",
+    "scale": "Room",
+    "camera": "Orbit",
+    "movement": "Flight",
+    "light": "Emissive",
+    "tags": [
+      "LED dots",
+      "volume display",
+      "light sculpture",
+      "blue kingfisher",
+      "fish",
+      "dive",
+      "light installation",
+      "fixed grid",
+      "bulbs",
+      "ripples"
+    ],
+    "signature": "An entire wingbeat travels through stationary rows of round lights. The same bulbs can become a feather, a splash and a patch of dark water.",
+    "form": "Place lenses on a fixed three-dimensional lattice. Sample the bird, fish and water between the lenses, sharing the emission among the eight nearest neighbours.",
+    "surface": "Leave a dark pocket around the eye and divide its catchlight smoothly across cells. Separate cobalt shoulders from the orange breast with a white collar.",
+    "optics": "Project each lit bulb as a convex lens with a hot centre and a small reflection. Let an orbit reveal gaps between the rows and keep the glow narrower than the gaps.",
+    "timing": "Delay the primary tips behind the shoulders, fold both wings for the plunge and lock the fish to the bill at the catch. Release a second expanding ring on the ascent.",
+    "frame": 24,
+    "check": "Step through the catch. Track one lamp near the waterline as its colour changes. The lamp must stay in its row and the fish must remain in the bill as the bird rises.",
+    "bypass": "Continuous luminous surfaces without separate bulbs",
+    "source": "bird.hpp Piece::make and Flight with Lattice::excite and Gallery::display in lattice.hpp"
+  },
+  "adapt": {
+    "keep": "Keep the fixed lamp addresses, three shutter samples per frame and round lens highlights.",
+    "change": "Replace the surfaces called by Piece::make and use Lattice::accent for small features that must stay bright between rows.",
+    "shared": "lattice.hpp distributes light in three dimensions before film.hpp resolves the taking lens and bloom.",
+    "start": "bird.hpp:207",
+    "main": "main.cpp:21"
+  },
+  "aliases": [
+    "volumetric display",
+    "3d LED cube",
+    "LED dot sculpture",
+    "illuminated dots",
+    "light matrix",
+    "pixel lights",
+    "LED lattice",
+    "light art"
+  ],
+  "simple": true,
+  "number": 513,
+  "id": "129a",
+  "title": "Volumetric LED sculpture",
+  "encodedTitle": "Volumetric LED sculpture · A blue kingfisher dives through a sheet of lit dots, catches a gold fish and lifts it clear of two widening rings.",
+  "crf": 15,
+  "poster": 24,
+  "entry": {
+    "keep": "Keep the fixed lamp addresses, three shutter samples per frame and round lens highlights.",
+    "change": "Replace the surfaces called by Piece::make and use Lattice::accent for small features that must stay bright between rows.",
+    "shared": "lattice.hpp distributes light in three dimensions before film.hpp resolves the taking lens and bloom.",
+    "start": "bird.hpp:207",
+    "main": "main.cpp:21"
+  },
+  "collection": "Sculpture",
+  "mechanism": "An entire wingbeat travels through stationary rows of round lights. The same bulbs can become a feather, a splash and a patch of dark water.",
+  "risk": "Step through the catch. Track one lamp near the waterline as its colour changes. The lamp must stay in its row and the fish must remain in the bill as the bird rises.",
+  "sha256": "edeaa19dbf2e5ac32971b156bcfa2044ac836fae6e142633c1a49cc8d20630c2",
+  "sourceSha256": "105246a621138db650f0022e9cbdf1922068dbb37111a70b2fa096ac82f695fb"
+}

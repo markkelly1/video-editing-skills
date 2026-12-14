@@ -1,0 +1,73 @@
+{
+  "style": "Isotype pictorial statistics",
+  "action": "Seven birds perch above three. The two outside birds hop down in turn until both rails hold five.",
+  "look": "Graphic design",
+  "subjects": [
+    "Birds",
+    "Science & space"
+  ],
+  "aliases": [
+    "pictorial statistics",
+    "unit chart",
+    "pictogram chart",
+    "isotype chart",
+    "picture graph",
+    "counting animation"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Room",
+    "camera": "Locked",
+    "movement": "Balance",
+    "light": "Studio",
+    "tags": [
+      "isotype",
+      "pictogram",
+      "unit chart",
+      "counting",
+      "comparison",
+      "birds",
+      "perches",
+      "pictorial statistics",
+      "equal units",
+      "graphic design",
+      "vermilion"
+    ],
+    "signature": "Each small bird counts as one. A fixed pitch and unchanging scale let the viewer read a difference between rows by the number of occupied positions alone.",
+    "form": "Make a single plump bird in profile with a tapered wing and a short wedge of a beak. Repeat it on two equal rails with one brass pin beneath each possible position.",
+    "surface": "Use one vermilion for the body, a deeper red for the folded wing and dark accents for the eye, beak and feet. A soft shadow lifts each bird from the page.",
+    "optics": "Use a locked orthographic front elevation. Bring the moving birds forward just far enough to clear the upper rail without changing their size.",
+    "timing": "Move the two end units one at a time. Let each dip, hop clear of the row, flap down and settle on its new pin. Leave the other eight still through the whole comparison.",
+    "frame": 42,
+    "check": "Count ten birds at every stage. Their outlines should remain separate in flight, and the two rows should finish with five birds directly above five matching positions.",
+    "bypass": "Two bars of changing length",
+    "source": "main.cpp Event, Picture::perch, plumage, feather, bird and isotype with diffusion.hpp BedShadow"
+  },
+  "adapt": {
+    "keep": "Keep one repeatable object per unit, equal spacing, a fixed camera and a visible vacancy at every free position.",
+    "change": "Choose another small object, assign it an action to cross the gap and set the initial and final illustrative counts in Picture.",
+    "shared": "Event links the transfer path to the crouch and wing strokes while each instance uses the same sculpture and slot spacing.",
+    "start": "main.cpp:99",
+    "main": "main.cpp:137"
+  },
+  "number": 624,
+  "id": "156d",
+  "title": "Isotype pictorial statistics",
+  "encodedTitle": "Isotype pictorial statistics · Seven birds perch above three. The two outside birds hop down in turn until both rails hold five.",
+  "crf": 14,
+  "poster": 42,
+  "entry": {
+    "keep": "Keep one repeatable object per unit, equal spacing, a fixed camera and a visible vacancy at every free position.",
+    "change": "Choose another small object, assign it an action to cross the gap and set the initial and final illustrative counts in Picture.",
+    "shared": "Event links the transfer path to the crouch and wing strokes while each instance uses the same sculpture and slot spacing.",
+    "start": "main.cpp:99",
+    "main": "main.cpp:137"
+  },
+  "collection": "Graphics",
+  "mechanism": "Each small bird counts as one. A fixed pitch and unchanging scale let the viewer read a difference between rows by the number of occupied positions alone.",
+  "risk": "Count ten birds at every stage. Their outlines should remain separate in flight, and the two rows should finish with five birds directly above five matching positions.",
+  "sha256": "a4f1d38a28006e227d7d9a7b4de9610dca2f63482e7ea7a717b5e2438e906ca1",
+  "sourceSha256": "9ecec7cba484526346e82da1719a20caf8058f29cee128f605537e280f73ccec"
+}

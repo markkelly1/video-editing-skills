@@ -1,0 +1,75 @@
+{
+  "style": "Rear-curtain flash",
+  "action": "A single roller skate takes a bend, dragging two amber bands that catch up as it slows.",
+  "look": "Cinematic",
+  "subjects": [
+    "Sport",
+    "Objects"
+  ],
+  "aliases": [
+    "second curtain sync",
+    "slow sync flash",
+    "rear curtain sync",
+    "dragging the shutter",
+    "flash and ambient",
+    "motion trails",
+    "roller skate",
+    "long exposure"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Kinetic",
+    "scale": "Intimate",
+    "camera": "Track",
+    "movement": "Turn",
+    "light": "Studio",
+    "tags": [
+      "flash",
+      "long exposure",
+      "rear curtain",
+      "slow sync",
+      "motion blur",
+      "light trails",
+      "roller skate",
+      "wheels",
+      "laces",
+      "rink",
+      "sports photography"
+    ],
+    "signature": "Two glowing wheels draw amber trails through blue shadow. At the leading edge a white flash picks out the eyelets and crossed laces.",
+    "form": "Use a single moving object with bright landmarks at different heights. Follow a shallow arc with a low camera so the rear wheels separate from the front pair.",
+    "surface": "Give the boot a softly coloured rim in the continuous light and a detailed leather finish under the flash. Mirror the sharp pose in a dark, slightly rough floor.",
+    "optics": "Accumulate 46 poses under the continuous lights, spreading each over its share of the travel. Add a single sharp exposure under a short white light at shutter close.",
+    "timing": "Let the skate gather speed through the middle of the shot and ease away at the far side. The previous 1.68 seconds supply the trail in each frame.",
+    "frame": 79,
+    "check": "Follow a bright wheel hub through the bend. The continuous light should extend behind its sharp outline in a smooth band and shrink as it slows.",
+    "bypass": "Fire the flash when the shutter opens",
+    "source": "main.cpp Flash::shutter and Flash::dolly, suede.hpp Skate::build, Skate::upper and Skate::wheel"
+  },
+  "adapt": {
+    "keep": "Keep the flash on the final pose and the camera moving across the whole ambient exposure.",
+    "change": "Replace Skate::build and its path, then measure the new speed for the sample spread and the floor contact shadows.",
+    "shared": "film.hpp supplies the depth buffer, mirrored floor camera, blur and display transform.",
+    "start": "suede.hpp:212",
+    "main": "main.cpp:70"
+  },
+  "number": 584,
+  "id": "146d",
+  "title": "Rear-curtain flash",
+  "encodedTitle": "Rear-curtain flash · A single roller skate takes a bend, dragging two amber bands that catch up as it slows.",
+  "crf": 15,
+  "poster": 79,
+  "entry": {
+    "keep": "Keep the flash on the final pose and the camera moving across the whole ambient exposure.",
+    "change": "Replace Skate::build and its path, then measure the new speed for the sample spread and the floor contact shadows.",
+    "shared": "film.hpp supplies the depth buffer, mirrored floor camera, blur and display transform.",
+    "start": "suede.hpp:212",
+    "main": "main.cpp:70"
+  },
+  "collection": "Cinematography",
+  "mechanism": "Two glowing wheels draw amber trails through blue shadow. At the leading edge a white flash picks out the eyelets and crossed laces.",
+  "risk": "Follow a bright wheel hub through the bend. The continuous light should extend behind its sharp outline in a smooth band and shrink as it slows.",
+  "sha256": "cc243933d11e44433d8fcef2ca43fe36c80efafc13f14ff2fd13d59a7bf30306",
+  "sourceSha256": "ce3896977e5b1291142c57bebfeb2baf9c8e8980c2c28a2c1af03068e790f246"
+}

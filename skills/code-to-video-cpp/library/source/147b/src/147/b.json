@@ -1,0 +1,69 @@
+{
+  "style": "Bright-field glass photography",
+  "action": "A heavy tumbler rocks across its foot, each swing bringing the black outlines closer until the rim settles level.",
+  "look": "Light & glass",
+  "subjects": [
+    "Objects"
+  ],
+  "aliases": [
+    "bright field glass",
+    "black line glassware",
+    "white background product glass",
+    "clear glass packshot"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Optics",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Balance",
+    "light": "Transmitted",
+    "tags": [
+      "bright field",
+      "black cards",
+      "tumbler",
+      "glassware",
+      "product photography",
+      "refraction",
+      "Fresnel reflection",
+      "white sweep",
+      "negative fill",
+      "clear glass"
+    ],
+    "signature": "A luminous diffuser fills the centre of a clear vessel while two black flags draw out its contour. The thick foot contains an inverted copy of the studio.",
+    "form": "Revolve a closed profile with separate inner and outer walls, a rounded four-unit lip and a heavy thirty-two-unit base. Pivot about the edge in contact with the sweep.",
+    "surface": "Use an index of 1.505 and slightly stronger absorption in red. Keep both bevel normals smooth so the rim carries two continuous reflections.",
+    "optics": "Split reflected and transmitted rays at the walls, inner floor and foot. Place narrow white strips in front and let the flanks of the vessel see black velvet beyond the diffuser.",
+    "timing": "Let the initial tilt increase for seven frames. Shorten successive rocking intervals while reducing the angle with the square of each interval.",
+    "frame": 12,
+    "check": "The rim must enclose clear white at maximum tilt. As the tumbler settles, the dark edge and its faint reflection should meet at the point of contact.",
+    "bypass": "Remove the black flags around the diffuser",
+    "source": "main.cpp Vessel::intersect, Still::motion, Still::surround and Still::trace"
+  },
+  "adapt": {
+    "keep": "Retain the closed optical thickness, the limited width of the white diffuser and the black side cards.",
+    "change": "Replace the generating profile with another glass object and match the support radius to its foot.",
+    "shared": "The same local intersection routine drives the direct view, internal bounces and floor reflection.",
+    "start": "main.cpp:22",
+    "main": "main.cpp:154"
+  },
+  "number": 586,
+  "id": "147b",
+  "title": "Bright-field glass photography",
+  "encodedTitle": "Bright-field glass photography · A heavy tumbler rocks across its foot, each swing bringing the black outlines closer until the rim settles level.",
+  "crf": 14,
+  "poster": 12,
+  "entry": {
+    "keep": "Retain the closed optical thickness, the limited width of the white diffuser and the black side cards.",
+    "change": "Replace the generating profile with another glass object and match the support radius to its foot.",
+    "shared": "The same local intersection routine drives the direct view, internal bounces and floor reflection.",
+    "start": "main.cpp:22",
+    "main": "main.cpp:154"
+  },
+  "collection": "Optics",
+  "mechanism": "A luminous diffuser fills the centre of a clear vessel while two black flags draw out its contour. The thick foot contains an inverted copy of the studio.",
+  "risk": "The rim must enclose clear white at maximum tilt. As the tumbler settles, the dark edge and its faint reflection should meet at the point of contact.",
+  "sha256": "7653995855fcc8cee1cf4d7029380f00f6219e499577ad781e0e6d7e015db796",
+  "sourceSha256": "918bfddf2a006830353110b2170d3186420053138dd670d4e4d9f2cfb477c73b"
+}

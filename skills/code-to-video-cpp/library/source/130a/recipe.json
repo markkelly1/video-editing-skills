@@ -1,0 +1,72 @@
+{
+  "style": "Sachplakat object poster",
+  "action": "A red safety pin draws two fraying hems together, dips once and springs shut beneath its enamel hood.",
+  "look": "Graphic design",
+  "subjects": [
+    "Objects"
+  ],
+  "simple": true,
+  "aliases": [
+    "Sachplakat",
+    "object poster",
+    "German poster style",
+    "Plakatstil",
+    "vintage product poster",
+    "safety pin advertisement"
+  ],
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Macro",
+    "camera": "Push in",
+    "movement": "Release",
+    "light": "Studio",
+    "tags": [
+      "Sachplakat",
+      "object poster",
+      "Plakatstil",
+      "advertising",
+      "safety pin",
+      "wool",
+      "spring",
+      "enamel",
+      "primary colours",
+      "lettering",
+      "clasp"
+    ],
+    "signature": "One oversized product and one short word share a bare field of colour. A single cast shadow makes the object stand clear of the ink.",
+    "form": "Wind a round wire through one and a half turns, then extend the two tangents into a needle and a fixed arm. Fold a stamped guard over the receiving end and gather the two hems on the moving wire.",
+    "surface": "Give enamel a deep red shadow, a vermilion face and a narrow cream glint. Keep the navy weave coarse enough to hold a single line of gold stitches.",
+    "optics": "Press heavy lettering against the yellow ground. Light from above left and reduce the moving reflections to a handful of distinct ink values.",
+    "timing": "Gather the cloth over three seconds. Check the point just below the hood, dip briefly and release it with a damped recoil in the last quarter.",
+    "frame": 62,
+    "check": "Follow the steel point as it rises. It should vanish behind the folded lip before the hems settle, while the word stays clear of both arms.",
+    "bypass": "Use continuous tones and a busy shop setting",
+    "source": "main.cpp Pin::spring, Pin::guard, Pin::cloth and Pin::shade"
+  },
+  "adapt": {
+    "keep": "Retain one enlarged product in action, a short heavy word and a hard shadow on a quiet ground.",
+    "change": "Swap the coil and hood for the working parts of a new product, then reset the word and the colour field.",
+    "shared": "The moving tangent of the spring sets the needle, the folded hems and their projected shadows.",
+    "start": "main.cpp:32",
+    "main": "main.cpp:187"
+  },
+  "number": 517,
+  "id": "130a",
+  "title": "Sachplakat object poster",
+  "encodedTitle": "Sachplakat object poster · A red safety pin draws two fraying hems together, dips once and springs shut beneath its enamel hood.",
+  "crf": 17,
+  "poster": 62,
+  "entry": {
+    "keep": "Retain one enlarged product in action, a short heavy word and a hard shadow on a quiet ground.",
+    "change": "Swap the coil and hood for the working parts of a new product, then reset the word and the colour field.",
+    "shared": "The moving tangent of the spring sets the needle, the folded hems and their projected shadows.",
+    "start": "main.cpp:32",
+    "main": "main.cpp:187"
+  },
+  "collection": "Graphics",
+  "mechanism": "One oversized product and one short word share a bare field of colour. A single cast shadow makes the object stand clear of the ink.",
+  "risk": "Follow the steel point as it rises. It should vanish behind the folded lip before the hems settle, while the word stays clear of both arms.",
+  "sha256": "4c905e7f648c43e5a9dd73080b12528bd7a41bdff12d8d6392303da1c8e84c8d",
+  "sourceSha256": "31cb88177a9775adfe2fc425f3aab6eb8c6fa24766ae45fd0898b0f6a5b77ad0"
+}

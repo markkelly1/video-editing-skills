@@ -1,0 +1,71 @@
+{
+  "style": "Sculpted cartoon caricature",
+  "action": "A man inflates his cheeks to blow out one birthday candle. It relights before his whiskers have settled.",
+  "look": "Cinematic",
+  "subjects": [
+    "People",
+    "Food & drink"
+  ],
+  "recipe": {
+    "family": "Sculpture",
+    "mood": "Mischievous",
+    "scale": "Intimate",
+    "camera": "Push in",
+    "movement": "Gesture",
+    "light": "Studio",
+    "tags": [
+      "caricature",
+      "sculpted cartoon",
+      "birthday",
+      "candle",
+      "cake",
+      "moustache",
+      "exaggerated pose",
+      "smear",
+      "puffed cheeks"
+    ],
+    "signature": "Hard wedges over tiny eyes give way to ballooning cheeks. The moustache overshoots the face on each change of direction.",
+    "form": "Widen a tapered jaw at the cheek line and ride a pair of hooked whiskers over the moving volumes. Shear the entire head and hat together across the snap.",
+    "surface": "Keep the skin warm and matte. Put lacquer highlights on the cherry trim and the satin bow tie.",
+    "optics": "Separate the silhouette from a diagonal field of cool light and bend the glow along with its flame.",
+    "timing": "Inflate the cheeks over 27 frames. Snap the head forward in eight, then delay the eyebrows behind the returning light.",
+    "frame": 40,
+    "check": "Check the hat against the moving skull in the smear and follow each pupil from the wick to the viewer.",
+    "bypass": "Rigid jaw with whiskers fixed to the face",
+    "source": "main.cpp Birthday::face, Birthday::cake and Stage::material"
+  },
+  "adapt": {
+    "keep": "Retain the tapered planes, moving cheek lobes, whole-head shear and delayed flexible tips.",
+    "change": "Recast the party guest with a different physical effort and choose a small reversal to undo the huge gesture.",
+    "shared": "craft.hpp frames the features in local coordinates and studio.hpp resolves the resulting meshes in depth.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:197"
+  },
+  "simple": false,
+  "aliases": [
+    "cartoon caricature",
+    "exaggerated animation",
+    "broad comedy",
+    "comic 3D",
+    "elastic face",
+    "animated caricature"
+  ],
+  "number": 546,
+  "id": "137b",
+  "title": "Sculpted cartoon caricature",
+  "encodedTitle": "Sculpted cartoon caricature · A man inflates his cheeks to blow out one birthday candle. It relights before his whiskers have settled.",
+  "crf": 17,
+  "poster": 40,
+  "entry": {
+    "keep": "Retain the tapered planes, moving cheek lobes, whole-head shear and delayed flexible tips.",
+    "change": "Recast the party guest with a different physical effort and choose a small reversal to undo the huge gesture.",
+    "shared": "craft.hpp frames the features in local coordinates and studio.hpp resolves the resulting meshes in depth.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:197"
+  },
+  "collection": "Sculpture",
+  "mechanism": "Hard wedges over tiny eyes give way to ballooning cheeks. The moustache overshoots the face on each change of direction.",
+  "risk": "Check the hat against the moving skull in the smear and follow each pupil from the wick to the viewer.",
+  "sha256": "9539885fbd14371ce29c621001a6fa1595607e9f60fc6c17273ca88bd9555831",
+  "sourceSha256": "0d12ab74f54aed91fbd4e6b15792521dd0c15c40cf6e9335c56046a881dc97f3"
+}

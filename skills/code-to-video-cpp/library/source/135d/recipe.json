@@ -1,0 +1,74 @@
+{
+  "style": "Responsive modular layout",
+  "action": "A three-car train runs into a square tile, pushing its neighbours aside as the route marker reaches the last stop.",
+  "look": "Graphic design",
+  "subjects": [
+    "Transport",
+    "Objects",
+    "Land & sky"
+  ],
+  "simple": true,
+  "aliases": [
+    "bento grid",
+    "responsive tiles",
+    "widget animation",
+    "responsive interface",
+    "modular dashboard",
+    "adaptive grid"
+  ],
+  "recipe": {
+    "family": "Graphics",
+    "mood": "Playful",
+    "scale": "Intimate",
+    "camera": "Locked",
+    "movement": "Transformation",
+    "light": "Studio",
+    "tags": [
+      "bento grid",
+      "responsive design",
+      "widgets",
+      "travel",
+      "train",
+      "route map",
+      "miniatures",
+      "interface motion",
+      "layout animation",
+      "soft shadows",
+      "icon design"
+    ],
+    "signature": "Rounded compartments trade space across fixed gutters. Each miniature responds to its new proportions by revealing more scenery, changing arrangement or redrawing its route.",
+    "form": "Subdivide an 840 by 440 tray into two rows with 16-unit gaps. Mask the miniature scenery inside each rounded aperture and give every moving piece real depth.",
+    "surface": "Give each section one pastel ground. Repeat dark enamel, warm white and vermilion across the train, clock, case and pin to link the five scenes.",
+    "optics": "Lock the camera square to the grid. Use a short offset shadow behind each tray and a tighter contact shadow under the contents.",
+    "timing": "Start the train into the narrow panel, expand its track from frame 14 and delay the lower row by 12 frames. Settle the pin as the row heights rebalance.",
+    "frame": 121,
+    "check": "Freeze at maximum compression. The clock face should remain round, the sun rays and pin should clear their rims and all five gutters should match.",
+    "bypass": "Hold the five panel boundaries fixed",
+    "source": "main.cpp Journey::Journey, Journey::Alpine, Journey::itinerary and Journey::expose"
+  },
+  "adapt": {
+    "keep": "Keep the constant gutter, shared shadow direction and individual sizing rules for each compartment.",
+    "change": "Replace the arrival with another object that needs room, then decide which neighbours can shrink and which need to rearrange.",
+    "shared": "The layout supplies each miniature with a moving centre, a width, a height and a matching rounded aperture.",
+    "start": "main.cpp:9",
+    "main": "main.cpp:228"
+  },
+  "number": 540,
+  "id": "135d",
+  "title": "Responsive modular layout",
+  "encodedTitle": "Responsive modular layout · A three-car train runs into a square tile, pushing its neighbours aside as the route marker reaches the last stop.",
+  "crf": 14,
+  "poster": 121,
+  "entry": {
+    "keep": "Keep the constant gutter, shared shadow direction and individual sizing rules for each compartment.",
+    "change": "Replace the arrival with another object that needs room, then decide which neighbours can shrink and which need to rearrange.",
+    "shared": "The layout supplies each miniature with a moving centre, a width, a height and a matching rounded aperture.",
+    "start": "main.cpp:9",
+    "main": "main.cpp:228"
+  },
+  "collection": "Graphics",
+  "mechanism": "Rounded compartments trade space across fixed gutters. Each miniature responds to its new proportions by revealing more scenery, changing arrangement or redrawing its route.",
+  "risk": "Freeze at maximum compression. The clock face should remain round, the sun rays and pin should clear their rims and all five gutters should match.",
+  "sha256": "38120a7f350274a09f1b146a90dfa7122f734af18faa05cc0689bac65a987850",
+  "sourceSha256": "ae408cef61a6f9a1f20f9c83932e85a2d8225a82900dbfc06966740d5cddf54a"
+}

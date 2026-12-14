@@ -1,0 +1,71 @@
+{
+  "style": "Luxury watch photography",
+  "action": "Light travels across a blue guilloché dial as the seconds hand advances and the exposed balance swings beneath it.",
+  "look": "Cinematic",
+  "subjects": [
+    "Objects",
+    "Machines"
+  ],
+  "aliases": [
+    "horology",
+    "macro product photography",
+    "luxury wristwatch",
+    "guilloche",
+    "rose gold watch"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Elegant",
+    "scale": "Macro",
+    "camera": "Orbit",
+    "movement": "Turn",
+    "light": "Studio",
+    "tags": [
+      "guilloché",
+      "watchmaking",
+      "macro",
+      "dial",
+      "brushed metal",
+      "rose gold",
+      "raking light",
+      "escapement",
+      "leather",
+      "crystal"
+    ],
+    "signature": "A narrow rake of light picks out minute repeated cuts in an enamel-blue surface. A second, cleaner reflection runs along the rounded precious metal edge.",
+    "form": "Build concentric stepped bezels, raised hour markers, faceted hands and an aperture over the moving train. Cut the pinions as separate toothed rings.",
+    "surface": "Disturb the dial normals in a repeated radial wave. Differentiate the polished bevels, brushed crown, steel spring and stitched leather by the width and colour of reflected light.",
+    "optics": "Let one bright panel cross the dial as the camera eases toward the normal. Keep a restrained glancing reflection on the crystal and let the strap drift out of focus.",
+    "timing": "Allow five small advances per second. Drive the balance and the spring from the same phase and pass the light over the aperture halfway through the move.",
+    "frame": 83,
+    "check": "Inspect the aperture for actual rotation beyond the glint. The hand shadow must follow the key without obscuring the repeated engraving.",
+    "bypass": "The dial flattens and the case loses its glints",
+    "source": "case.hpp Housing::make and escapement.hpp Movement::hands build the watch. main.cpp Atelier::engrave and Atelier::shoot light the dial."
+  },
+  "adapt": {
+    "keep": "Keep the grazing reflection, readable mechanism and precision contrast between grooves and bevels.",
+    "change": "Replace the case, hands and ornament with a different machined instrument or small luxury object.",
+    "shared": "The casing, exposed gears, hands and crystal share one camera and reflected studio panels.",
+    "start": "case.hpp:61",
+    "main": "main.cpp:132"
+  },
+  "number": 613,
+  "id": "154a",
+  "title": "Luxury watch photography",
+  "encodedTitle": "Luxury watch photography · Light travels across a blue guilloché dial as the seconds hand advances and the exposed balance swings beneath it.",
+  "crf": 15,
+  "poster": 83,
+  "entry": {
+    "keep": "Keep the grazing reflection, readable mechanism and precision contrast between grooves and bevels.",
+    "change": "Replace the case, hands and ornament with a different machined instrument or small luxury object.",
+    "shared": "The casing, exposed gears, hands and crystal share one camera and reflected studio panels.",
+    "start": "case.hpp:61",
+    "main": "main.cpp:132"
+  },
+  "collection": "Cinematography",
+  "mechanism": "A narrow rake of light picks out minute repeated cuts in an enamel-blue surface. A second, cleaner reflection runs along the rounded precious metal edge.",
+  "risk": "Inspect the aperture for actual rotation beyond the glint. The hand shadow must follow the key without obscuring the repeated engraving.",
+  "sha256": "c3876974dba84f0953271dc44cdcc0956cb39ee29a2b4e9cac56e881f8b19b16",
+  "sourceSha256": "bd7daca229391a986b79521eef594af60e05413d5c9fa5ddec5dee7383da3c76"
+}

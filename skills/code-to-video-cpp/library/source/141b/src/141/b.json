@@ -1,0 +1,72 @@
+{
+  "style": "Doppler velocity radar",
+  "action": "A radar sweep catches two opposing winds curling around one eye and resolves them into green and red lobes.",
+  "look": "Scientific imaging",
+  "subjects": [
+    "Land & sky",
+    "Science & space"
+  ],
+  "aliases": [
+    "weather radar",
+    "storm radar",
+    "Doppler weather display",
+    "radial velocity",
+    "radar sweep"
+  ],
+  "simple": false,
+  "recipe": {
+    "family": "Science",
+    "mood": "Tense",
+    "scale": "Landscape",
+    "camera": "Tilt",
+    "movement": "Flow",
+    "light": "False colour",
+    "tags": [
+      "weather radar",
+      "Doppler",
+      "velocity",
+      "storm",
+      "radial wind",
+      "polar grid",
+      "red and green",
+      "sweep",
+      "conical beam",
+      "vortex",
+      "rain band"
+    ],
+    "signature": "A fan of luminous rays updates a dark range grid one bearing at a time. Inbound returns turn green and outbound returns turn red, exposing the two sides of a vortex.",
+    "form": "Build an illustrative storm with an advecting core, rising rain bands and a rotating wind field. Sample it at 368 bearings, 112 range gates and seven elevations.",
+    "surface": "Project the velocity onto the local radar ray before assigning colour. Quantise the speed, weight opacity by rainfall and keep faint outlying echoes between the range rings.",
+    "optics": "Intersect each camera ray with the seven elevation cones. Lower the viewpoint as the sweep repeats so echoes high above the outer rings separate from their footprints.",
+    "timing": "Use 68 frames per revolution. Let each new bearing replace its previous sample, fading the old return gently until the next visit.",
+    "frame": 112,
+    "check": "Track a patch just behind the beam. Its velocity colour should hold until the next pass even while the lens moves, and the paired lobes should reverse sign across the core.",
+    "bypass": "Unsigned rainfall intensity on a flat disc",
+    "source": "main.cpp Storm::echo, Radar::sweep, graticule and display with science.hpp Lens::at and Film::diffuse"
+  },
+  "adapt": {
+    "keep": "Keep signed velocity, staggered sample times and perspective separation of the nested sweep cones.",
+    "change": "Swap the vortex for a different three-dimensional flow and set the return strength from the local scattering medium.",
+    "shared": "A single antenna angle selects the sample time for every polar cell and positions the illuminated sweep.",
+    "start": "main.cpp:15",
+    "main": "main.cpp:142"
+  },
+  "number": 562,
+  "id": "141b",
+  "title": "Doppler velocity radar",
+  "encodedTitle": "Doppler velocity radar · A radar sweep catches two opposing winds curling around one eye and resolves them into green and red lobes.",
+  "crf": 15,
+  "poster": 112,
+  "entry": {
+    "keep": "Keep signed velocity, staggered sample times and perspective separation of the nested sweep cones.",
+    "change": "Swap the vortex for a different three-dimensional flow and set the return strength from the local scattering medium.",
+    "shared": "A single antenna angle selects the sample time for every polar cell and positions the illuminated sweep.",
+    "start": "main.cpp:15",
+    "main": "main.cpp:142"
+  },
+  "collection": "Science",
+  "mechanism": "A fan of luminous rays updates a dark range grid one bearing at a time. Inbound returns turn green and outbound returns turn red, exposing the two sides of a vortex.",
+  "risk": "Track a patch just behind the beam. Its velocity colour should hold until the next pass even while the lens moves, and the paired lobes should reverse sign across the core.",
+  "sha256": "2ee8d34db3690f52c143424ca90a148b6337314435019852fafa0a9b7a1aace5",
+  "sourceSha256": "42f5f7297f54d4244799eb344428c30ebb23e1f04ef9ceae854a45c47824918d"
+}

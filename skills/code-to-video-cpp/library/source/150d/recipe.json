@@ -1,0 +1,69 @@
+{
+  "style": "White architectural model photography",
+  "action": "Nine white roof blades fold back to reveal a spiral stair, then spread out and close over the court.",
+  "look": "Naturalistic",
+  "subjects": [
+    "Architecture",
+    "Objects"
+  ],
+  "recipe": {
+    "family": "Architecture",
+    "mood": "Elegant",
+    "scale": "Intimate",
+    "camera": "Orbit",
+    "movement": "Reveal",
+    "light": "Studio",
+    "tags": [
+      "white architectural model",
+      "maquette",
+      "model photography",
+      "architectural study",
+      "white card",
+      "miniature",
+      "brise soleil",
+      "louvres",
+      "courtyard"
+    ],
+    "signature": "The whole building sits on the exposed edge of a layered board. Card thickness, a fine handrail and the tree crowns establish its scale before the mechanism moves.",
+    "form": "Cut the gallery into two solid wings with one void between them. Hang the movable blades on parallel rails above a separate inner stair.",
+    "surface": "Keep white stock on the trees and structure. Reveal the joins with narrow gaps and let the glazed recesses read as a darker grade of the same card.",
+    "optics": "Orbit just above the eaves with the steps in focus. Let a grazing rear lamp pick out the stair treads and use a broad front source to hold the shaded façades.",
+    "timing": "Turn the blades one after another, slide the bank to the back and pause over the open court. Extend the bank again before flattening each blade.",
+    "frame": 31,
+    "check": "Check both end views for the nearest corner of the base. The pencil-thin rails, visible sheet edges and tree shadows should survive even when the roofs are at their brightest.",
+    "bypass": "A full-scale building without a model base",
+    "source": "main.cpp uses StudioModel::base, StudioModel::louvre and StudioModel::tree for the model and Print::photograph for lighting and selective focus."
+  },
+  "adapt": {
+    "keep": "Keep the board in shot, repeat the same white stock and reserve a clear opening for one working detail.",
+    "change": "Replace the gallery and stair with a new building, then make one canopy or wall operable.",
+    "shared": "The model uses the same solids from space.hpp in the lens and in all three shadow views from light.hpp.",
+    "start": "main.cpp:15",
+    "main": "main.cpp:252"
+  },
+  "aliases": [
+    "architecture maquette",
+    "white scale model",
+    "foamcore model",
+    "architectural miniature"
+  ],
+  "simple": true,
+  "number": 600,
+  "id": "150d",
+  "title": "White architectural model photography",
+  "encodedTitle": "White architectural model photography · Nine white roof blades fold back to reveal a spiral stair, then spread out and close over the court.",
+  "crf": 15,
+  "poster": 31,
+  "entry": {
+    "keep": "Keep the board in shot, repeat the same white stock and reserve a clear opening for one working detail.",
+    "change": "Replace the gallery and stair with a new building, then make one canopy or wall operable.",
+    "shared": "The model uses the same solids from space.hpp in the lens and in all three shadow views from light.hpp.",
+    "start": "main.cpp:15",
+    "main": "main.cpp:252"
+  },
+  "collection": "Architecture",
+  "mechanism": "The whole building sits on the exposed edge of a layered board. Card thickness, a fine handrail and the tree crowns establish its scale before the mechanism moves.",
+  "risk": "Check both end views for the nearest corner of the base. The pencil-thin rails, visible sheet edges and tree shadows should survive even when the roofs are at their brightest.",
+  "sha256": "92474c2c9be660ba70c1a76a145cb8138c8ac25152d3a0e3f5212156b3b7eb41",
+  "sourceSha256": "d54df6994e3c587047b0412fea68a6c7e2b6e75fbbbb2d7dab0e0d4be5295678"
+}

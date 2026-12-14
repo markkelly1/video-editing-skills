@@ -1,0 +1,73 @@
+{
+  "style": "American Tonalism",
+  "action": "A lone rower crosses a violet marsh at dusk. Two strokes break the reflected treeline and leave gold rings behind the boat.",
+  "look": "Painterly",
+  "subjects": [
+    "Land & sky",
+    "People",
+    "Water & sea life"
+  ],
+  "simple": true,
+  "aliases": [
+    "tonalist landscape",
+    "American tonalist painting",
+    "tonalist nocturne",
+    "dusk landscape painting"
+  ],
+  "recipe": {
+    "family": "Painting",
+    "mood": "Quiet",
+    "scale": "Landscape",
+    "camera": "Push in",
+    "movement": "Flow",
+    "light": "Sunset",
+    "tags": [
+      "American Tonalism",
+      "tonalist",
+      "landscape",
+      "twilight",
+      "atmosphere",
+      "scumbling",
+      "pond",
+      "reeds",
+      "rowboat",
+      "mist",
+      "dusk",
+      "reflection"
+    ],
+    "signature": "Umbers and violets draw distant banks into the same soft air. One narrow passage of warm light and its broken reflection carry the eye.",
+    "form": "Build overlapping shelves of ground, loose tree crowns and a low boat between banks of reeds. Pivot the oar on the near rail and solve both arms to its moving handle.",
+    "surface": "Temper successive banks with a common mauve glaze. Scatter short touches of colour around the treeline and blend their edges into the sky.",
+    "optics": "Render a second view mirrored in the water. Break its surface with expanding rings centred where each blade stroke meets the pond.",
+    "timing": "Follow the punt just enough to see parallax in the reeds. Give the two strokes a long recovery and let the last rings widen as the bow reaches the bank.",
+    "frame": 76,
+    "check": "Look away from the boat and follow a trunk to the water. Its reflection should begin directly under it and briefly lose its edges as a ring crosses.",
+    "bypass": "Sharp local colour without the shared dusk glaze",
+    "source": "main.cpp Marsh::land, Marsh::punt, Marsh::water and Marsh::make"
+  },
+  "adapt": {
+    "keep": "Retain the compressed values, softly lost distances and a small warm accent crossing a cooler field.",
+    "change": "Replace the boat in punt and redistribute the enclosing trees around the new line of travel.",
+    "shared": "One scene supplies both the direct view and the upside-down geometry disturbed by the oar.",
+    "start": "main.cpp:50",
+    "main": "main.cpp:241"
+  },
+  "number": 543,
+  "id": "136c",
+  "title": "American Tonalism",
+  "encodedTitle": "American Tonalism · A lone rower crosses a violet marsh at dusk. Two strokes break the reflected treeline and leave gold rings behind the boat.",
+  "crf": 17,
+  "poster": 76,
+  "entry": {
+    "keep": "Retain the compressed values, softly lost distances and a small warm accent crossing a cooler field.",
+    "change": "Replace the boat in punt and redistribute the enclosing trees around the new line of travel.",
+    "shared": "One scene supplies both the direct view and the upside-down geometry disturbed by the oar.",
+    "start": "main.cpp:50",
+    "main": "main.cpp:241"
+  },
+  "collection": "Painting",
+  "mechanism": "Umbers and violets draw distant banks into the same soft air. One narrow passage of warm light and its broken reflection carry the eye.",
+  "risk": "Look away from the boat and follow a trunk to the water. Its reflection should begin directly under it and briefly lose its edges as a ring crosses.",
+  "sha256": "f351c049ed6663cd68af5ac1abe016b023d9b686d4f65fa49515d2e49c410d64",
+  "sourceSha256": "abc1e1cd0fef01445bd7d87e9fe4584396401dcf81d95d5f0a8b09fb7293b518"
+}

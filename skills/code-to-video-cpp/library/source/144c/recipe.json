@@ -1,0 +1,73 @@
+{
+  "style": "Super 8 daylight reversal",
+  "action": "A striped beach ball bounces past a pier and slows just as a wash of turquoise water reaches it.",
+  "look": "Cinematic",
+  "subjects": [
+    "Objects",
+    "Land & sky",
+    "Water & sea life"
+  ],
+  "aliases": [
+    "Super 8 film",
+    "8 mm home movie",
+    "holiday film",
+    "colour reversal",
+    "cine camera"
+  ],
+  "simple": true,
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Playful",
+    "scale": "Landscape",
+    "camera": "Handheld",
+    "movement": "Impact",
+    "light": "Daylight",
+    "tags": [
+      "Super 8",
+      "reversal",
+      "home movie",
+      "beach ball",
+      "seaside",
+      "summer",
+      "sand",
+      "pier",
+      "Ferris wheel",
+      "gate weave",
+      "grain"
+    ],
+    "signature": "Dense red and yellow vinyl against a turquoise sea, with pearly whites that run quickly into the shoulder. The small gate wanders slightly as the operator follows the bounce.",
+    "form": "Stitch six curved panels onto a rotating inflatable ball. Shorten each successive flight, squash the ball at contact, then let the moving swash lift it in the shallows.",
+    "surface": "Hold rich primary dyes under direct summer light. Use a short highlight roll-off, coarse clumped grain and smaller independent fluctuations in the three dye records.",
+    "optics": "Use a deep field with a gentle falloff towards the corners. Track with a slight delay and reflect the spinning ball in the wet sand using a return ray.",
+    "timing": "Pull each 24 fps exposure partway towards its nearest 18 fps gate position. Place the shrinking impacts at sampled instants so the beach ball really touches the surface.",
+    "frame": 31,
+    "check": "Step through the first landing. Watch the gap between the ball and its shadow close, then check that the coloured seams stay on the vinyl through the rebound.",
+    "bypass": "Clean stabilised video with even cadence",
+    "source": "resort.hpp pose, beachBall and resort with Stage::compose, material and run in main.cpp"
+  },
+  "adapt": {
+    "keep": "Keep the late camera correction, saturated daylight primaries, visible grain and slight registration wander.",
+    "change": "Replace the ball and pier with a new outdoor action whose changing direction gives the operator something to follow.",
+    "shared": "The same pose and swash functions drive the bounce, wet reflection, contact shade and camera target.",
+    "start": "resort.hpp:17",
+    "main": "stage.hpp:314"
+  },
+  "number": 575,
+  "id": "144c",
+  "title": "Super 8 daylight reversal",
+  "encodedTitle": "Super 8 daylight reversal · A striped beach ball bounces past a pier and slows just as a wash of turquoise water reaches it.",
+  "crf": 16,
+  "poster": 31,
+  "entry": {
+    "keep": "Keep the late camera correction, saturated daylight primaries, visible grain and slight registration wander.",
+    "change": "Replace the ball and pier with a new outdoor action whose changing direction gives the operator something to follow.",
+    "shared": "The same pose and swash functions drive the bounce, wet reflection, contact shade and camera target.",
+    "start": "resort.hpp:17",
+    "main": "stage.hpp:314"
+  },
+  "collection": "Cinematography",
+  "mechanism": "Dense red and yellow vinyl against a turquoise sea, with pearly whites that run quickly into the shoulder. The small gate wanders slightly as the operator follows the bounce.",
+  "risk": "Step through the first landing. Watch the gap between the ball and its shadow close, then check that the coloured seams stay on the vinyl through the rebound.",
+  "sha256": "4006ba588c6f3090d86081d7823f6407708ac361d3f2fb5bf723f9e5ac1661d5",
+  "sourceSha256": "1f0773ec3307515801feae1f7da3ac74f75c45a5b6ea5d74fa6844460d1b9895"
+}

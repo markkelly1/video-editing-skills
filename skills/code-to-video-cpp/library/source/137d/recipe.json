@@ -1,0 +1,74 @@
+{
+  "style": "Luminous elemental animation",
+  "action": "A cloud misses a drooping flower with its first drop, squeezes out a shower and finds its own blush lit by the bloom.",
+  "look": "Cinematic",
+  "subjects": [
+    "Land & sky",
+    "Plants & insects",
+    "Water & sea life"
+  ],
+  "recipe": {
+    "family": "Atmosphere",
+    "mood": "Tender",
+    "scale": "Room",
+    "camera": "Push in",
+    "movement": "Growth",
+    "light": "Emissive",
+    "tags": [
+      "cloud",
+      "luminous",
+      "elemental character",
+      "volumetric lighting",
+      "water droplets",
+      "flower",
+      "cloud animation",
+      "ray marching",
+      "soft character",
+      "rain"
+    ],
+    "signature": "A cloud folds into a squint as its cool core brightens. The flower below opens and warms the cloud from underneath.",
+    "form": "Combine moving ellipsoidal volumes with noise across four scales. Compress the high lobes and spread the base while keeping the eyes and mouth in the same moving frame.",
+    "surface": "Integrate light through varying vapour density. Leave thinner pockets for the eyes and shade falling liquid with a distinct glassy edge.",
+    "optics": "March the key through the volume from above and behind. Integrate towards the first solid surface on each camera ray, then bring in a warm secondary source below.",
+    "timing": "Miss on the first drop. Slide across to aim, squeeze at frame 57 and delay the returning light until the petals start to spread.",
+    "frame": 122,
+    "check": "Trace the mouth through the squeeze and release. Check that individual drops leave the moving cloud before falling independently.",
+    "bypass": "Opaque white lobes with a single surface highlight",
+    "source": "main.cpp Mist::build, Mist::scatter, expression and blossom"
+  },
+  "adapt": {
+    "keep": "Keep the illuminated density field, the face registered within it and the returning light from the subject below.",
+    "change": "Swap the vapour profile, the released material and the response of its companion together.",
+    "shared": "studio.hpp resolves the solid surfaces first so Mist::scatter can terminate each view ray against the matching depth.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:240"
+  },
+  "simple": false,
+  "aliases": [
+    "living cloud",
+    "elemental character",
+    "volumetric character",
+    "animated weather",
+    "fluffy sky",
+    "animated mist",
+    "magical glow"
+  ],
+  "number": 548,
+  "id": "137d",
+  "title": "Luminous elemental animation",
+  "encodedTitle": "Luminous elemental animation · A cloud misses a drooping flower with its first drop, squeezes out a shower and finds its own blush lit by the bloom.",
+  "crf": 17,
+  "poster": 122,
+  "entry": {
+    "keep": "Keep the illuminated density field, the face registered within it and the returning light from the subject below.",
+    "change": "Swap the vapour profile, the released material and the response of its companion together.",
+    "shared": "studio.hpp resolves the solid surfaces first so Mist::scatter can terminate each view ray against the matching depth.",
+    "start": "main.cpp:6",
+    "main": "main.cpp:240"
+  },
+  "collection": "Atmosphere",
+  "mechanism": "A cloud folds into a squint as its cool core brightens. The flower below opens and warms the cloud from underneath.",
+  "risk": "Trace the mouth through the squeeze and release. Check that individual drops leave the moving cloud before falling independently.",
+  "sha256": "d180a75693bf94161fc9ae7e7de82241e53546b299d7a7d83d18078c2ce6b98b",
+  "sourceSha256": "fc440f1109f492cea9c77e3b5225f820219fe6c2b6f5f97be4b5e8f6b3f0cf23"
+}

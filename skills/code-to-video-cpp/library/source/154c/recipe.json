@@ -1,0 +1,72 @@
+{
+  "style": "Aerial wildlife tracking",
+  "action": "A scarlet macaw banks over the rainforest and glides between waterfalls above a turquoise gorge.",
+  "look": "Cinematic",
+  "subjects": [
+    "Birds",
+    "Land & sky",
+    "Water & sea life"
+  ],
+  "aliases": [
+    "aerial tracking shot",
+    "wildlife documentary",
+    "chase camera",
+    "nature cinematography",
+    "macaw"
+  ],
+  "simple": false,
+  "recipe": {
+    "family": "Cinematography",
+    "mood": "Awe",
+    "scale": "Landscape",
+    "camera": "Follow",
+    "movement": "Flight",
+    "light": "Daylight",
+    "tags": [
+      "aerial tracking",
+      "parallax",
+      "macaw",
+      "rainforest",
+      "waterfalls",
+      "river gorge",
+      "wing beats",
+      "flight feathers",
+      "spray",
+      "motion blur"
+    ],
+    "signature": "A wide lens flies beside the animal and slips behind it as a gorge opens below. Nearby treetops rush past while distant ridges shift slowly through haze.",
+    "form": "Build the route through a three-dimensional valley with different heights of canopy, cliff ledges and cataracts. Fan individual primary feathers from a wrist that follows the elbow on each beat.",
+    "surface": "Shade the overlapping vanes, soften distant ridges by range and concentrate the spray where each sheet of water strikes the river.",
+    "optics": "Follow the flight path with a changing lateral offset and a small fraction of the bank angle. Reproject the landscape over the shutter and sample the moving feathers separately.",
+    "timing": "Start alongside the bird on a run of wingbeats. Pull over its shoulder on the descent, pass the falling water on a bank and let the wings open out for the final glide.",
+    "frame": 141,
+    "check": "Compare a nearby branch with the far wall throughout the bank. Check that both wing tips clear the frame and the head stays sharp when the feathers blur.",
+    "bypass": "The bird crosses a stationary view of the gorge",
+    "source": "flight.hpp Macaw::route and Macaw::wing lead the movement. gorge.hpp Gorge::cataract builds the falls. main.cpp Pass::drift and Pass::shoot follow the bird."
+  },
+  "adapt": {
+    "keep": "Keep a close wide camera, a clear subject and several distinct distances passing at different speeds.",
+    "change": "Design a new route around landmarks, then time the animal’s gait or flight to the changes in terrain.",
+    "shared": "The route sets the animal pose and camera trajectory while separate exposure samples resolve each layer of motion.",
+    "start": "flight.hpp:34",
+    "main": "main.cpp:179"
+  },
+  "number": 615,
+  "id": "154c",
+  "title": "Aerial wildlife tracking",
+  "encodedTitle": "Aerial wildlife tracking · A scarlet macaw banks over the rainforest and glides between waterfalls above a turquoise gorge.",
+  "crf": 15,
+  "poster": 141,
+  "entry": {
+    "keep": "Keep a close wide camera, a clear subject and several distinct distances passing at different speeds.",
+    "change": "Design a new route around landmarks, then time the animal’s gait or flight to the changes in terrain.",
+    "shared": "The route sets the animal pose and camera trajectory while separate exposure samples resolve each layer of motion.",
+    "start": "flight.hpp:34",
+    "main": "main.cpp:179"
+  },
+  "collection": "Cinematography",
+  "mechanism": "A wide lens flies beside the animal and slips behind it as a gorge opens below. Nearby treetops rush past while distant ridges shift slowly through haze.",
+  "risk": "Compare a nearby branch with the far wall throughout the bank. Check that both wing tips clear the frame and the head stays sharp when the feathers blur.",
+  "sha256": "8a67617e4944d5accdb840993da9e847d243db30ac9b9cf064b7873d17b702de",
+  "sourceSha256": "19a1af76352abf2e9183bea000db18187309e5071e4de86d3aea803aca2e1ae3"
+}
